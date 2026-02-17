@@ -1,0 +1,3148 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>AI Timetable Schedule - Transposed View</title>
+            <style>
+                body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 20px; background: #f5f5f5; }
+                .container { max-width: 99%; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+                h1, h2 { color: #2c3e50; text-align: center; }
+                .stats { background: #e8f4f8; padding: 15px; border-radius: 5px; margin-bottom: 20px; display: flex; justify-content: space-around; flex-wrap: wrap; }
+                .stat-item { margin: 10px; padding: 10px 20px; background: white; border-radius: 5px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+                .stat-good { color: #27ae60; font-weight: bold; }
+                .stat-bad { color: #e74c3c; font-weight: bold; }
+                .day-section { margin-bottom: 40px; overflow-x: auto; }
+                .day-title { background: linear-gradient(135deg, #2c3e50, #4a6491); color: white; padding: 15px; border-radius: 8px; margin: 20px 0 10px 0; font-size: 1.4em; text-align: center; }
+                table { border-collapse: collapse; width: 100%; margin: 10px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: center; font-size: 12px; }
+                th { background: #2c3e50; color: white; position: sticky; }
+                .session-cell { border-radius: 4px; padding: 6px; margin: 2px; font-size: 11px; line-height: 1.3; }
+                .lab-session { background: #ffebee; border-left: 4px solid #e74c3c; }
+                .lecture-session { background: #e8f5e8; border-left: 4px solid #27ae60; }
+                .multi-slot { vertical-align: middle; }
+                .room-header { background: #34495e !important; color: white; font-weight: bold; }
+                .time-header { background: #2c3e50 !important; white-space: nowrap; }
+                .room-type { font-size: 10px; color: #95a5a6; font-style: italic; }
+                .empty-room { background: #f9f9f9; color: #bdc3c7; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>📅 AI Timetable Schedule - Room View</h1>
+                <h2>Generated using Fast Genetic Algorithm (Rooms vs Time)</h2>
+        
+                <div class="stats">
+                    <div class="stat-item">
+                        <div style="font-size: 14px; color: #7f8c8d;">Fitness Score</div>
+                        <div class="stat-good" style="font-size: 18px;">1.0000</div>
+                    </div>
+                    <div class="stat-item">
+                        <div style="font-size: 14px; color: #7f8c8d;">Total Penalty</div>
+                        <div class="stat-bad" style="font-size: 18px;">260</div>
+                    </div>
+                    <div class="stat-item">
+                        <div style="font-size: 14px; color: #7f8c8d;">Assigned Sessions</div>
+                        <div style="font-size: 18px; color: #3498db;">350/350</div>
+                    </div>
+                </div>
+        <div class="day-section"><h3 class="day-title">Friday</h3><table><tr><th class="room-header">Room / Time</th><th class="time-header">08:00</th><th class="time-header">08:30</th><th class="time-header">09:00</th><th class="time-header">09:30</th><th class="time-header">10:00</th><th class="time-header">10:30</th><th class="time-header">11:00</th><th class="time-header">11:30</th><th class="time-header">12:00</th><th class="time-header">12:30</th><th class="time-header">13:00</th><th class="time-header">13:30</th><th class="time-header">14:00</th><th class="time-header">14:30</th><th class="time-header">15:00</th><th class="time-header">15:30</th><th class="time-header">16:00</th></tr><tr><td class="room-header">A-317<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Probability & Statistics</strong><br>
+                                Stats Faculty<br>
+                                Sec: BSCS-2A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Fatima Shahzad<br>
+                                Sec: BSCS-2A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Islamic Studies</strong><br>
+                                Ms. Tahira Ramzan<br>
+                                Sec: BSCS-2A<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td></tr><tr><td class="room-header">A-320<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Database Systems</strong><br>
+                                Dr. Muhammad Yasin<br>
+                                Sec: BSSE-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Digital Marketing</strong><br>
+                                Business Faculty<br>
+                                Sec: BSCS-7<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-321<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Digital Marketing</strong><br>
+                                Business Faculty<br>
+                                Sec: BSCS-7<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-1</strong><br>
+                                PC Faculty 2<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-322<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Dr. Atiq Ur Rehman<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Networks</strong><br>
+                                Dr. Muhammad Jasim Saeed<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-408<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Distributed Computing</strong><br>
+                                Dr. Sheheryar Malik<br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-104<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Networks</strong><br>
+                                Dr. Jasim Saeed<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-105<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-1</strong><br>
+                                PC Faculty 3<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-301<br><span class="room-type">LECTURE</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-302<br><span class="room-type">LECTURE</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-303<br><span class="room-type">LECTURE</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-304<br><span class="room-type">LECTURE</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-305<br><span class="room-type">LECTURE</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-306<br><span class="room-type">LECTURE</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-307 (DLD)<br><span class="room-type">LECTURE</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 1<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Digital Logic & Design</strong><br>
+                                Ms. Saadia Aziz<br>
+                                Sec: BSCS-2B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Digital Logic & Design</strong><br>
+                                Ms. Saadia Aziz<br>
+                                Sec: BSCS-2A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 2<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Application of ICT Lab</strong><br>
+                                Ms. Mahjabeen Sami<br>
+                                Sec: BSCS-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Application of ICT Lab</strong><br>
+                                Ms. Mahjabeen Sami<br>
+                                Sec: BSCS-1B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 3<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Mr. Tasawar Abbas<br>
+                                Sec: BSSE-1B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics</strong><br>
+                                Mr. Tasawar Abbas<br>
+                                Sec: BSSE-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 4<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Ms. Maiza Akhter<br>
+                                Sec: BSDS-1,BSCGV-1,2,3<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Ms. Maiza Akhter<br>
+                                Sec: BSCY-1<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 5<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Advanced Computer Programming Lab</strong><br>
+                                Mr. Muhammad Ahmad<br>
+                                Sec: BSCS-5B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Advanced Computer Programming Lab</strong><br>
+                                Mr. Muhammad Ahmad<br>
+                                Sec: BSCS-5A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 6<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Computer Organization & Assembly Language Lab</strong><br>
+                                Ms. Mehwish Sami<br>
+                                Sec: BSCS-4<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Application of ICT Lab</strong><br>
+                                Ms. Mehwish Sami<br>
+                                Sec: BSCS-1C<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr></table></div><div class="day-section"><h3 class="day-title">Monday</h3><table><tr><th class="room-header">Room / Time</th><th class="time-header">08:00</th><th class="time-header">08:30</th><th class="time-header">09:00</th><th class="time-header">09:30</th><th class="time-header">10:00</th><th class="time-header">10:30</th><th class="time-header">11:00</th><th class="time-header">11:30</th><th class="time-header">12:00</th><th class="time-header">12:30</th><th class="time-header">13:00</th><th class="time-header">13:30</th><th class="time-header">14:00</th><th class="time-header">14:30</th><th class="time-header">15:00</th><th class="time-header">15:30</th><th class="time-header">16:00</th></tr><tr><td class="room-header">A-317<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSDS-1,BSCGV-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-320<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Technical & Business Writing</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-321<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>College Algebra</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSCGV-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-2</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSCS-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-1</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSCS-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Technical & Business Writing</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSSE-4,BSCGV-3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-322<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Calculus and Analytic Geometry</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCGV-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Multivariate Calculus</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Multivariate Calculus</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Multivariate Calculus</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-408<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Blockchain Technologies</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Tuba Mansoor<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Calculus and Analytic Geometry</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCGV-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-104<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Tuba Mansoor<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Tuba Mansoor<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Professional Practices</strong><br>
+                                Ms. Sidra Rani<br>
+                                Sec: BSCS-8<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-105<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Graph Theory</strong><br>
+                                Ms. Sidra Rani<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Graph Theory</strong><br>
+                                Ms. Sidra Rani<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Abdul Raheem Aleem<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Requirement Engineering</strong><br>
+                                Ms. Nadia Qureshi<br>
+                                Sec: BSSE-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Zarmina Jahangir<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-301<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Waqas Ahmad<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Information Security</strong><br>
+                                Mr. Waqas Ahmad<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Tuba Mansoor<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Information Security</strong><br>
+                                Mr. Waqas Ahmad<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Tuba Mansoor<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-302<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CS Faculty 2<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CS Faculty 2<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Sidra Rani<br>
+                                Sec: BSCS-2B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Ms. Kanza Zafar<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Professional Practices</strong><br>
+                                Ms. Sidra Rani<br>
+                                Sec: BSCS-8<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-303<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Atika Islam<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Theory of Automata</strong><br>
+                                Dr. Jamal Uddin<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Operating Systems</strong><br>
+                                Ms. Nadia Qureshi<br>
+                                Sec: BSSE-5<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CS Faculty 2<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Formal Methods</strong><br>
+                                Ms. Nadia Qureshi<br>
+                                Sec: BSSE-5,6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-304<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Compiler Construction</strong><br>
+                                Dr. Jamal Uddin<br>
+                                Sec: BSCS-8<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Mr. Muhammad Haroon<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Information Security</strong><br>
+                                Mr. Waqas Ahmad<br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Engineering</strong><br>
+                                Ms. Atika Islam<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Information Security</strong><br>
+                                Mr. Waqas Ahmad<br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-305<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT </strong><br>
+                                Mr. Talha Tariq<br>
+                                Sec: BSSE-1B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Networks</strong><br>
+                                Ms. Kanza Zafar<br>
+                                Sec: BSSE-5,6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Theory of Automata</strong><br>
+                                Dr. Jamal Uddin<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CS Faculty 2<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-306<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Web Programming</strong><br>
+                                Mr. Muhammad Mohsin<br>
+                                Sec: BSSE-4<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CS Faculty 2<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Mr. Muhammad Haroon<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Atika Islam<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-307 (DLD)<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                IT Faculty<br>
+                                Sec: BSIT-1<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Engineering</strong><br>
+                                Ms. Atika Islam<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                Mr. Talha Tariq<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Organization & Assembly Language</strong><br>
+                                Dr. Jamal Uddin<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 1<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>RCST Computer Lab</strong><br>
+                                nan<br>
+                                Sec: nan<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>RCST Computer Lab</strong><br>
+                                nan<br>
+                                Sec: nan<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 2<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Data Structures & Algorithms Lab</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-3A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Data Structures & Algorithms Lab</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-3B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 3<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Ms. Zarmina Jahangir<br>
+                                Sec: BSCS-1B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Ms. Zarmina Jahangir<br>
+                                Sec: BSCS-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 4<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Data Structures & Algorithms Lab</strong><br>
+                                Mr. Abdul Raheem Aleem<br>
+                                Sec: BSSE-3B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Data Structures & Algorithms Lab</strong><br>
+                                Mr. Abdul Raheem Aleem<br>
+                                Sec: BSSE-3A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 5<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Operating Systems Lab</strong><br>
+                                Ms. Nadia Qureshi<br>
+                                Sec: BSSE-5<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Application of ICT Lab</strong><br>
+                                IT Faculty<br>
+                                Sec: BSIT-1<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 6<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Computer Networks Lab</strong><br>
+                                Ms. Kanza Zafar<br>
+                                Sec: BSSE-5,6<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Operating Systems Lab</strong><br>
+                                Ms. Dua Mahmood<br>
+                                Sec: BSCS-5A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr></table></div><div class="day-section"><h3 class="day-title">Thursday</h3><table><tr><th class="room-header">Room / Time</th><th class="time-header">08:00</th><th class="time-header">08:30</th><th class="time-header">09:00</th><th class="time-header">09:30</th><th class="time-header">10:00</th><th class="time-header">10:30</th><th class="time-header">11:00</th><th class="time-header">11:30</th><th class="time-header">12:00</th><th class="time-header">12:30</th><th class="time-header">13:00</th><th class="time-header">13:30</th><th class="time-header">14:00</th><th class="time-header">14:30</th><th class="time-header">15:00</th><th class="time-header">15:30</th><th class="time-header">16:00</th></tr><tr><td class="room-header">A-317<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Madeeha Kanwal<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Dr. Awais Sattar<br>
+                                Sec: BSDS-1,BSCGV-1,2,3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Dr. Awais Sattar<br>
+                                Sec: BSDS-1,BSCGV-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Design Principles & Practices I</strong><br>
+                                CGV Faculty<br>
+                                Sec: BSCGV-2,3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Probability & Statistics</strong><br>
+                                Stats Faculty<br>
+                                Sec: BSCS-2A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-320<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Complex Problem Solving</strong><br>
+                                Mr. Noor Ullah Khan<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Dr. Aumme Hani<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Drawing I</strong><br>
+                                CGV Faculty<br>
+                                Sec: BSCGV-1,2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Muhammad Ayaz Farid<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Muhammad Sameer Sohail<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-321<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Mr. Khawar Iqbal<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Ms. Rimsha Anwar<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Dr. Aumme Hani<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Ms. Hira Ateeq<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Database Systems</strong><br>
+                                Dr. Muhammad Yasin<br>
+                                Sec: BSSE-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-322<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Mr. Muhammad Faraz<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Distributed Computing</strong><br>
+                                Dr. Asif Nauman<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Muhammad Ayaz Farid<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Distributed Computing</strong><br>
+                                Dr. Asif Nauman<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Design & Analysis of Algorithms</strong><br>
+                                Dr. Madeeha Fatima<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-408<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                CS Faculty 1<br>
+                                Sec: BSCS-1B<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Ms. Hira Ateeq<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Networks</strong><br>
+                                Mr. Ahsan Imtiaz<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Hira Rafique<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-104<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Artificial Intelligence</strong><br>
+                                Dr. Ayesha Kashif<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Technopreneurship</strong><br>
+                                Mr. Ahsan Imtiaz<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Distributed Computing</strong><br>
+                                Dr. Asif Nauman<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Design & Analysis of Algorithms</strong><br>
+                                Dr. Madeeha Fatima<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Health, Nutrition and Safety</strong><br>
+                                HND Faculty<br>
+                                Sec: BSCS-7<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-105<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Dr. Awais Sattar<br>
+                                Sec: BSDS-1,BSCGV-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Design & Analysis of Algorithms</strong><br>
+                                Dr. Madeeha Fatima<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Technopreneurship</strong><br>
+                                Mr. Ahsan Imtiaz<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                 <br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Advanced Computer Programming</strong><br>
+                                CS Faculty 3<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-301<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Dr. Aumme Hani<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Mahjabeen Sami<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Design & Analysis of Algorithms</strong><br>
+                                Dr. Madeeha Fatima<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Hira Rafique<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Distributed Computing</strong><br>
+                                Dr. Sheheryar Malik<br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-302<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Ms. Rimsha Anwar<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Mr. Tasawar Abbas<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                 <br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Health, Nutrition and Safety</strong><br>
+                                HND Faculty<br>
+                                Sec: BSCS-7<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Islamic Studies</strong><br>
+                                Ms. Ammara Abbas<br>
+                                Sec: BSSE-2<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td></tr><tr><td class="room-header">B-303<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Distributed Computing</strong><br>
+                                Dr. Asif Nauman<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Ms. Maiza Akhter<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Fatima Shahzad<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                CS Faculty 6<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Family Life in 21st Century</strong><br>
+                                Ammara Abbas<br>
+                                Sec: BSCS-8<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td></tr><tr><td class="room-header">B-304<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Design & Architecture</strong><br>
+                                Dr. Muhammad Yasin<br>
+                                Sec: BSSE-5,6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                 <br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>French Language</strong><br>
+                                Ms. Muqadas Shahzadi<br>
+                                Sec: BSCS-7<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-1</strong><br>
+                                PC Faculty 1<br>
+                                Sec: BSSE-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-305<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Networks</strong><br>
+                                Mr. Ahsan Imtiaz<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>French Language</strong><br>
+                                Ms. Muqadas Shahzadi<br>
+                                Sec: BSCS-7<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                English Faculty<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-1</strong><br>
+                                PC Faculty 4<br>
+                                Sec: BSDS-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-306<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Applied Physics</strong><br>
+                                Ms. Maiza Akhter<br>
+                                Sec: BSDS-1,BSCGV-1,2,3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                English Faculty<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Advanced Computer Programming</strong><br>
+                                CS Faculty 3<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-1</strong><br>
+                                PC Faculty 5<br>
+                                Sec: BSCGV-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-307 (DLD)<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Muhammad Ahmad<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Intro to Hadith & Seerah</strong><br>
+                                Bushra Ghafoor<br>
+                                Sec: BSCS-4<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Intro to Hadith & Seerah</strong><br>
+                                Bushra Ghafoor<br>
+                                Sec: BSSE-4<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Islamic Studies</strong><br>
+                                Tahira Ramzan<br>
+                                Sec: BSCS-2B<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 1<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Object Oriented Programming Lab</strong><br>
+                                Ms. Javaria Abid<br>
+                                Sec: BSCS-2A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Digital Logic & Design</strong><br>
+                                Ms. Saadia Aziz<br>
+                                Sec: BSCS-2A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 2<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Digital Logic & Design Lab</strong><br>
+                                Ms. Saadia Aziz<br>
+                                Sec: BSCS-2B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Mr. Muhammad Sameer Sohail<br>
+                                Sec: BSCS-1D<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 3<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Drawing I Lab</strong><br>
+                                CGV Faculty<br>
+                                Sec: BSCGV-1,2<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Ms. Rimsha Anwar<br>
+                                Sec: BSCS-1C<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 4<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Database Systems Lab</strong><br>
+                                Mr. Muhammad Ayaz Farid<br>
+                                Sec: BSSE-4<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Software Design & Architecture Lab</strong><br>
+                                Dr. Muhammad Yasin<br>
+                                Sec: BSSE-5,6<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 5<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Computer Networks Lab</strong><br>
+                                Mr. Muhammad Sameer Sohail<br>
+                                Sec: BSCS-5A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Artificial Intelligence Lab</strong><br>
+                                Ms. Mahjabeen Sami<br>
+                                Sec: BSCS-6<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 6<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Ms. Hira Ateeq<br>
+                                Sec: BSCS-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Mr. Tasawar Abbas<br>
+                                Sec: BSSE-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr></table></div><div class="day-section"><h3 class="day-title">Tuesday</h3><table><tr><th class="room-header">Room / Time</th><th class="time-header">08:00</th><th class="time-header">08:30</th><th class="time-header">09:00</th><th class="time-header">09:30</th><th class="time-header">10:00</th><th class="time-header">10:30</th><th class="time-header">11:00</th><th class="time-header">11:30</th><th class="time-header">12:00</th><th class="time-header">12:30</th><th class="time-header">13:00</th><th class="time-header">13:30</th><th class="time-header">14:00</th><th class="time-header">14:30</th><th class="time-header">15:00</th><th class="time-header">15:30</th><th class="time-header">16:00</th></tr><tr><td class="room-header">A-317<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSDS-1,BSCGV-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-320<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Technical & Business Writing</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSSE-4,BSCGV-3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-321<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-2</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSCS-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-1</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSCS-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Technical & Business Writing</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Mahwish Aslam<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-322<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Multivariate Calculus</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Multivariate Calculus</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Pre-Calculus-2</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>College Algebra</strong><br>
+                                Math Faculty 3<br>
+                                Sec: BSCGV-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-408<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Blockchain Technologies</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Zarmina Jahangir<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Multivariate Calculus</strong><br>
+                                Math Faculty 2<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-104<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Abdul Raheem Aleem<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td>
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Web Programming</strong><br>
+                                Mr. Muhammad Haroon<br>
+                                Sec: BSCS-4<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        </tr><tr><td class="room-header">B-105<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Zarmina Jahangir<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Tuba Mansoor<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Zarmina Jahangir<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Linear Algebra</strong><br>
+                                Math Faculty 1<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Web Engineering</strong><br>
+                                Mr. Talha Tariq<br>
+                                Sec: BSSE-5,6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-301<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Abdul Raheem Aleem<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Graph Theory</strong><br>
+                                Ms. Sidra Rani<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Abdul Raheem Aleem<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Zarmina Jahangir<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Business Process Engineering</strong><br>
+                                Mr. Muhammad Mohsin<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-302<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Tuba Mansoor<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Operating Systems</strong><br>
+                                Ms. Nadia Qureshi<br>
+                                Sec: BSSE-5<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Formal Methods</strong><br>
+                                Ms. Nadia Qureshi<br>
+                                Sec: BSSE-5,6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Abdul Raheem Aleem<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                IT Faculty<br>
+                                Sec: BSCS-2B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-303<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Graph Theory</strong><br>
+                                Ms. Sidra Rani<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Information Security</strong><br>
+                                Mr. Waqas Ahmad<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Ms. Kanza Zafar<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Ms. Kanza Zafar<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Asim Mansha<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-304<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Requirement Engineering</strong><br>
+                                Ms. Nadia Qureshi<br>
+                                Sec: BSSE-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Networks</strong><br>
+                                Ms. Kanza Zafar<br>
+                                Sec: BSSE-5,6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Atika Islam<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Organization & Assembly Language</strong><br>
+                                Dr. Jamal Uddin<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Madeeha Kanwal<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-305<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Information Security</strong><br>
+                                Mr. Waqas Ahmad<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Compiler Construction</strong><br>
+                                Dr. Jamal Uddin<br>
+                                Sec: BSCS-8<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                IT Faculty<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Mobile Application Development</strong><br>
+                                Mr. Muhammad Haroon<br>
+                                Sec: BSCS-6<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Hijab Sahar<br>
+                                Sec: BSCS-2A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td></tr><tr><td class="room-header">B-306<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Ms. Kanza Zafar<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                IT Faculty<br>
+                                Sec: BSCS-2B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Hijab Sahar<br>
+                                Sec: BSDS-1,BSCGV-3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Web Engineering</strong><br>
+                                Mr. Talha Tariq<br>
+                                Sec: BSSE-5,6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Operating Systems</strong><br>
+                                Ms. Dua Mahmood<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-307 (DLD)<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CS Faculty 2<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Operating Systems</strong><br>
+                                Ms. Dua Mahmood<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Object Oriented Programming</strong><br>
+                                Ms. Javaria Abid<br>
+                                Sec: BSCS-2B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                IT Faculty<br>
+                                Sec: BSIT-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CY Faculty<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 1<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>RCST Computer Lab</strong><br>
+                                nan<br>
+                                Sec: nan<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Ms. Madeeha Kanwal<br>
+                                Sec: BSSE-1B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 2<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Ms. Atika Islam<br>
+                                Sec: BSCS-1C<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Operating Systems Lab</strong><br>
+                                Ms. Dua Mahmood<br>
+                                Sec: BSCS-5B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 3<br><span class="room-type">LAB</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Mobile Application Development Lab</strong><br>
+                                Mr. Muhammad Haroon<br>
+                                Sec: BSCS-6<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Advanced Computer Programming Lab</strong><br>
+                                Ms. Uzma Kiran<br>
+                                Sec: BSSE-4<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 4<br><span class="room-type">LAB</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Application of ICT Lab</strong><br>
+                                Mr. Talha Tariq<br>
+                                Sec: BSSE-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Ms. Ayesha Majid<br>
+                                Sec: BSCS-1E<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 5<br><span class="room-type">LAB</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Web Programming Lab</strong><br>
+                                Mr. Muhammad Mohsin<br>
+                                Sec: BSSE-4<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Dr. Awais Sattar<br>
+                                Sec: BSDS-1,BSCGV-2<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 6<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Database Systems Lab</strong><br>
+                                Mr. Asim Mansha<br>
+                                Sec: BSCS-4<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Application of ICT Lab</strong><br>
+                                CY Faculty<br>
+                                Sec: BSCY-1<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr></table></div><div class="day-section"><h3 class="day-title">Wednesday</h3><table><tr><th class="room-header">Room / Time</th><th class="time-header">08:00</th><th class="time-header">08:30</th><th class="time-header">09:00</th><th class="time-header">09:30</th><th class="time-header">10:00</th><th class="time-header">10:30</th><th class="time-header">11:00</th><th class="time-header">11:30</th><th class="time-header">12:00</th><th class="time-header">12:30</th><th class="time-header">13:00</th><th class="time-header">13:30</th><th class="time-header">14:00</th><th class="time-header">14:30</th><th class="time-header">15:00</th><th class="time-header">15:30</th><th class="time-header">16:00</th></tr><tr><td class="room-header">A-317<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Communication Skills</strong><br>
+                                Ms. Fatima Zahid<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-8<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-8<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-8<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-320<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Development</strong><br>
+                                nan<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Business Process Engineering</strong><br>
+                                Mr. Muhammad Mohsin<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Asim Mansha<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Database Systems</strong><br>
+                                Mr. Asim Mansha<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-321<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Data Structures & Algorithms</strong><br>
+                                Mr. Mudassar Rehman<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Business Process Engineering</strong><br>
+                                Mr. Muhammad Mohsin<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Database Systems</strong><br>
+                                Mr. Asim Mansha<br>
+                                Sec: BSCS-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Madeeha Kanwal<br>
+                                Sec: BSSE-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Madeeha Kanwal<br>
+                                Sec: BSSE-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-322<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                Mr. Talha Tariq<br>
+                                Sec: BSSE-1B<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CY Faculty<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CY Faculty<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Hijab Sahar<br>
+                                Sec: BSDS-1,BSCGV-3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">A-408<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Business Process Engineering</strong><br>
+                                Mr. Muhammad Mohsin<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Operating Systems</strong><br>
+                                Ms. Dua Mahmood<br>
+                                Sec: BSCS-5A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                Ms. Hijab Sahar<br>
+                                Sec: BSDS-1,BSCGV-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Hijab Sahar<br>
+                                Sec: BSCS-2A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Object Oriented Programming</strong><br>
+                                Ms. Javaria Abid<br>
+                                Sec: BSCS-2A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-104<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Operating Systems</strong><br>
+                                Ms. Dua Mahmood<br>
+                                Sec: BSCS-5B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                CY Faculty<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Object Oriented Programming</strong><br>
+                                Ms. Javaria Abid<br>
+                                Sec: BSCS-2A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Object Oriented Programming</strong><br>
+                                Ms. Javaria Abid<br>
+                                Sec: BSCS-2B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Complex Problem Solving</strong><br>
+                                Mr. Noor Ullah Khan<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-105<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                CY Faculty<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Noor Ullah Khan<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Complex Problem Solving</strong><br>
+                                Mr. Noor Ullah Khan<br>
+                                Sec: BSCS-7B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Complex Problem Solving</strong><br>
+                                Mr. Noor Ullah Khan<br>
+                                Sec: BSCS-7C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Object Oriented Programming</strong><br>
+                                Ms. Uzma Kiran<br>
+                                Sec: BSSE-2,BSCGV-3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-301<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Complex Problem Solving</strong><br>
+                                Mr. Noor Ullah Khan<br>
+                                Sec: BSCS-7A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Site Reliability Engineering</strong><br>
+                                Ms. Uzma Kiran<br>
+                                Sec: BSSE-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Site Reliability Engineering</strong><br>
+                                Ms. Uzma Kiran<br>
+                                Sec: BSSE-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Advanced Computer Programming</strong><br>
+                                Ms. Uzma Kiran<br>
+                                Sec: BSSE-4<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Ayesha Majid<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-302<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Object Oriented Programming</strong><br>
+                                Ms. Uzma Kiran<br>
+                                Sec: BSSE-2,BSCGV-3<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Ms. Ayesha Majid<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Ayesha Majid<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Discrete Structures</strong><br>
+                                Ms. Ayesha Majid<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Mr. Khawar Iqbal<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-303<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Ms. Ayesha Majid<br>
+                                Sec: BSCS-1E<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Mr. Khawar Iqbal<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Mr. Khawar Iqbal<br>
+                                Sec: BSCS-3C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Mr. Khawar Iqbal<br>
+                                Sec: BSCS-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Mr. Muhammad Faraz<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-304<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Computer Architecture</strong><br>
+                                Mr. Khawar Iqbal<br>
+                                Sec: BSCS-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Mr. Muhammad Faraz<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Mr. Muhammad Faraz<br>
+                                Sec: BSCS-1B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Mr. Muhammad Faraz<br>
+                                Sec: BSCS-1D<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Probability & Statistics</strong><br>
+                                Stats Faculty<br>
+                                Sec: BSCS-2B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-305<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Functional English</strong><br>
+                                Mr. Muhammad Faraz<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Engineering</strong><br>
+                                Mr. Muhammad Fawad<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Probability & Statistics</strong><br>
+                                Stats Faculty<br>
+                                Sec: BSCS-2B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Probability & Statistics</strong><br>
+                                Stats Faculty<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Engineering</strong><br>
+                                Mr. Muhammad Fawad<br>
+                                Sec: BSSE-3B<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">B-306<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Probability & Statistics</strong><br>
+                                Stats Faculty<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                CS Faculty 1<br>
+                                Sec: BSCS-1C<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Problem Solving I</strong><br>
+                                Mr. Muhammad Fawad<br>
+                                Sec: BSSE-2<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Engineering</strong><br>
+                                Mr. Muhammad Fawad<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="4" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                CS Faculty 1<br>
+                                Sec: BSCS-1D<br>
+                                <small>120 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td></tr><tr><td class="room-header">B-307 (DLD)<br><span class="room-type">LECTURE</span></td>
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Software Engineering</strong><br>
+                                Mr. Muhammad Fawad<br>
+                                Sec: BSSE-3A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Dr. Ayesha Kashif<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Application of ICT</strong><br>
+                                CS Faculty 1<br>
+                                Sec: BSCS-1A<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Artificial Intelligence</strong><br>
+                                Dr. Ayesha Kashif<br>
+                                Sec: BSCS-6<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="3" class="multi-slot">
+                            <div class="session-cell lecture-session">
+                                <strong>Programming Fundamentals</strong><br>
+                                Dr. Ayesha Kashif<br>
+                                Sec: BSCY-1<br>
+                                <small>90 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 1<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Web Programming Lab</strong><br>
+                                Mr. Muhammad Haroon<br>
+                                Sec: BSCS-4<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Design Principles & Practices I Lab</strong><br>
+                                CGV Faculty<br>
+                                Sec: BSCGV-2,3<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 2<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Data Structures & Algorithms Lab</strong><br>
+                                Mr. Asim Mansha<br>
+                                Sec: BSCS-3C<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Dr. Aumme Hani<br>
+                                Sec: BSIT-1<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 3<br><span class="room-type">LAB</span></td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Programming Fundamentals Lab</strong><br>
+                                Ms. Madeeha Kanwal<br>
+                                Sec: BSSE-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Ms. Hira Ateeq<br>
+                                Sec: BSCS-1A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 4<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Application of ICT Lab</strong><br>
+                                Ms. Hijab Sahar<br>
+                                Sec: BSDS-1,BSCGV-1<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Object Oriented Programming Lab</strong><br>
+                                Mr. Muhammad Ayaz Farid<br>
+                                Sec: BSSE-2,BSCGV-3<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 5<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Object Oriented Programming Lab</strong><br>
+                                Ms. Javaria Abid<br>
+                                Sec: BSCS-2B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Computer Networks Lab</strong><br>
+                                Mr. Muhammad Sameer Sohail<br>
+                                Sec: BSCS-5B<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr><tr><td class="room-header">Lab 6<br><span class="room-type">LAB</span></td>
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Digital Logic & Design Lab</strong><br>
+                                Ms. Saadia Aziz<br>
+                                Sec: BSCS-2A<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        
+                        <td colspan="6" class="multi-slot">
+                            <div class="session-cell lab-session">
+                                <strong>Applied Physics Lab</strong><br>
+                                Ms. Rimsha Anwar<br>
+                                Sec: BSCS-1C<br>
+                                <small>180 min</small>
+                            </div>
+                        </td>
+                        <td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td><td class="empty-room">—</td></tr></table></div>
+                <div style="margin-top: 40px; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+                    <h3 style="color: #2c3e50;">Schedule Summary - Room View</h3>
+                    <p><strong>Layout:</strong> Rooms are listed vertically (rows), time slots horizontally (columns)</p>
+                    <p><strong>Room Legend:</strong> <span style="color: #e74c3c; font-weight: bold;">■</span> Lab Sessions | <span style="color: #27ae60; font-weight: bold;">■</span> Lecture Sessions</p>
+                    <p><strong>Quality:</strong> Excellent</p>
+                    <p><strong>Room Utilization:</strong> 350 sessions scheduled across 20 rooms</p>
+                    <p><strong>Generated:</strong> 2026-02-04 10:49:51</p>
+                </div>
+            </div>
+        </body>
+        </html>
+        

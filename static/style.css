@@ -1,0 +1,242 @@
+/* Reset & Base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f2f5;
+}
+
+/* MAIN CONTAINER */
+.main-container {
+    display: flex;
+    min-height: 100vh;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    flex: 1;
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    overflow-y: auto;
+    max-width: 400px;
+}
+
+.left-panel h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.left-panel ol li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.left-panel ul li {
+    margin-bottom: 6px;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    flex: 2;
+    padding: 0 10px;
+}
+
+.header h1 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.upload-btn, .generate-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px 5px 10px 0;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.upload-btn {
+    background-color: #3498db;
+    color: white;
+}
+
+.upload-btn:hover {
+    background-color: #2980b9;
+}
+
+.generate-btn {
+    background-color: #27ae60;
+    color: white;
+}
+
+.generate-btn:hover {
+    background-color: #1e8449;
+}
+
+.file-name {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 13px;
+    color: #555;
+}
+
+.download-buttons {
+    margin-top: 15px;
+}
+
+.download-buttons button {
+    padding: 10px 18px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #f39c12;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.download-buttons button:hover {
+    background: #d68910;
+}
+
+#status {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* TIMETABLE CONTAINER */
+.timetable-container {
+    margin-top: 20px;
+    overflow-x: auto;
+    border-radius: 12px;
+    background: #fff;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .left-panel {
+        max-width: 100%;
+    }
+}
+
+/* Add to your existing style.css */
+
+.code-section {
+    margin-top: 30px;
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.code-section h3 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.code-block {
+    margin-bottom: 15px;
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 5px;
+    border-left: 4px solid #3498db;
+}
+
+.code-block h4 {
+    color: #2c3e50;
+    margin: 0 0 8px 0;
+    font-size: 0.95em;
+}
+
+.code-block code {
+    display: block;
+    background: #282c34;
+    color: #abb2bf;
+    padding: 10px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.85em;
+    line-height: 1.4;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.tip-box {
+    margin-top: 20px;
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    border-radius: 8px;
+    padding: 15px;
+    border-left: 4px solid #2196f3;
+}
+
+.tip-box h4 {
+    color: #1565c0;
+    margin-top: 0;
+    font-size: 1em;
+}
+
+.tip-box ul {
+    margin: 10px 0 0 0;
+    padding-left: 20px;
+}
+
+.tip-box li {
+    margin-bottom: 5px;
+    font-size: 0.9em;
+    color: #37474f;
+}
+
+/* Update existing styles */
+.left-panel {
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.left-panel ol {
+    margin-bottom: 20px;
+}
+
+.upload-btn i, .generate-btn i, .download-btn i {
+    margin-right: 8px;
+}
+
+.download-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: center;
+}

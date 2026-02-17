@@ -1,0 +1,351 @@
+session_id,course_name,teacher_name,section_id,duration,is_lab,day,start_time,end_time,room_id,room_type
+1,Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1A,90,False,Monday,14:00,15:30,B-105,LECTURE
+2,Discrete Structures,CS Faculty 2,BSCS-1A,90,False,Monday,08:00,09:30,B-302,LECTURE
+3,Programming Fundamentals,Ms. Atika Islam,BSCS-1C,90,False,Monday,08:00,09:30,B-303,LECTURE
+4,Discrete Structures,CS Faculty 2,BSCS-1C,90,False,Monday,09:30,11:00,B-302,LECTURE
+5,Compiler Construction,Dr. Jamal Uddin,BSCS-8,90,False,Monday,08:00,09:30,B-304,LECTURE
+6,Application of ICT,CS Faculty 1,BSCS-1B,120,False,Thursday,08:00,10:00,A-408,LECTURE
+7,Mobile Application Development,Mr. Muhammad Haroon,BSCS-6,120,False,Tuesday,12:30,14:30,B-305,LECTURE
+8,Application of ICT,CS Faculty 1,BSCS-1D,120,False,Wednesday,14:00,16:00,B-306,LECTURE
+9,Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3B,90,False,Tuesday,08:00,09:30,B-301,LECTURE
+10,Software Engineering,Mr. Muhammad Fawad,BSSE-3B,90,False,Wednesday,09:30,11:00,B-305,LECTURE
+11,Application of ICT,Mr. Talha Tariq,BSSE-1B,120,False,Wednesday,08:00,10:00,A-322,LECTURE
+12,Web Programming,Mr. Muhammad Mohsin,BSSE-4,120,False,Monday,08:00,10:00,B-306,LECTURE
+13,Application of ICT,IT Faculty,BSIT-1,120,False,Monday,08:00,10:00,B-307 (DLD),LECTURE
+14,Data Structures & Algorithms,Mr. Asim Mansha,BSCS-3C,90,False,Tuesday,14:00,15:30,B-303,LECTURE
+15,Communication Skills,Ms. Fatima Zahid,BSCS-3C,90,False,Monday,08:00,09:30,A-317,LECTURE
+16,Discrete Structures,Ms. Tuba Mansoor,BSSE-1A,90,False,Monday,08:00,09:30,B-104,LECTURE
+17,Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1A,90,False,Tuesday,14:00,15:30,B-304,LECTURE
+18,Computer Networks,Dr. Jasim Saeed,BSCS-5A,90,False,Friday,08:00,09:30,B-104,LECTURE
+19,Graph Theory,Ms. Sidra Rani,BSCS-5A,90,False,Monday,08:00,09:30,B-105,LECTURE
+20,Programming Fundamentals,Dr. Ayesha Kashif,BSCY-1,90,False,Wednesday,09:30,11:00,B-307 (DLD),LECTURE
+21,Functional English,Ms. Mahwish Aslam,BSCY-1,90,False,Monday,08:00,09:30,A-320,LECTURE
+22,Operating Systems,Ms. Dua Mahmood,BSCS-5B,90,False,Tuesday,14:00,15:30,B-306,LECTURE
+23,Discrete Structures,CY Faculty,BSCY-1,90,False,Tuesday,14:00,15:30,B-307 (DLD),LECTURE
+24,Calculus and Analytic Geometry,Math Faculty 2,BSCGV-2,90,False,Monday,08:00,09:30,A-322,LECTURE
+25,Web Programming,Mr. Muhammad Haroon,BSCS-4,120,False,Tuesday,14:30,16:30,B-104,LECTURE
+26,Functional English,Ms. Fatima Zahid,"BSDS-1,BSCGV-1",90,False,Monday,09:30,11:00,A-317,LECTURE
+27,Programming Fundamentals,Dr. Awais Sattar,"BSDS-1,BSCGV-2",90,False,Thursday,08:00,09:30,B-105,LECTURE
+28,College Algebra,Math Faculty 3,BSCGV-1,90,False,Monday,08:00,09:30,A-321,LECTURE
+29,Discrete Structures,Ms. Hijab Sahar,"BSDS-1,BSCGV-3",90,False,Tuesday,11:00,12:30,B-306,LECTURE
+30,Drawing I,CGV Faculty,"BSCGV-1,2",90,False,Thursday,11:00,12:30,A-320,LECTURE
+31,Theory of Automata,Dr. Jamal Uddin,BSCS-6,90,False,Monday,09:30,11:00,B-303,LECTURE
+32,Object Oriented Programming,Ms. Javaria Abid,BSCS-2B,90,False,Tuesday,11:00,12:30,B-307 (DLD),LECTURE
+33,Object Oriented Programming,Ms. Javaria Abid,BSCS-2A,90,False,Wednesday,11:00,12:30,B-104,LECTURE
+34,Discrete Structures,Ms. Hijab Sahar,BSCS-2A,90,False,Tuesday,14:30,16:00,B-305,LECTURE
+35,Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3A,90,False,Tuesday,09:30,11:00,B-104,LECTURE
+36,Software Engineering,Mr. Muhammad Fawad,BSSE-3A,90,False,Wednesday,08:00,09:30,B-307 (DLD),LECTURE
+37,Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7A,90,False,Wednesday,08:00,09:30,B-301,LECTURE
+38,Object Oriented Programming,Ms. Uzma Kiran,"BSSE-2,BSCGV-3",90,False,Wednesday,08:00,09:30,B-302,LECTURE
+39,Discrete Structures,Ms. Tuba Mansoor,BSSE-2,90,False,Monday,09:30,11:00,B-104,LECTURE
+40,Operating Systems,Ms. Nadia Qureshi,BSSE-5,90,False,Monday,11:00,12:30,B-303,LECTURE
+41,Site Reliability Engineering,Ms. Uzma Kiran,BSSE-6,90,False,Wednesday,09:30,11:00,B-301,LECTURE
+42,Pre-Calculus-1,PC Faculty 1,BSSE-1,90,False,Thursday,12:30,14:00,B-304,LECTURE
+43,Software Requirement Engineering,Ms. Nadia Qureshi,BSSE-4,90,False,Monday,12:30,14:00,B-105,LECTURE
+44,Graph Theory,Ms. Sidra Rani,BSCS-5B,90,False,Monday,09:30,11:00,B-105,LECTURE
+45,Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3A,90,False,Tuesday,11:00,12:30,A-408,LECTURE
+46,Programming Fundamentals,Ms. Ayesha Majid,BSCS-1E,90,False,Wednesday,08:00,09:30,B-303,LECTURE
+47,Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3B,90,False,Tuesday,12:30,14:00,B-104,LECTURE
+48,Computer Architecture,Mr. Khawar Iqbal,BSCS-3B,90,False,Wednesday,09:30,11:00,B-303,LECTURE
+49,Problem Solving I,Dr. Aumme Hani,BSIT-1,90,False,Thursday,08:00,09:30,B-301,LECTURE
+50,Problem Solving I,Mr. Noor Ullah Khan,BSCS-1B,90,False,Wednesday,09:30,11:00,B-105,LECTURE
+51,Problem Solving I,Mr. Waqas Ahmad,BSCS-1D,90,False,Monday,08:00,09:30,B-301,LECTURE
+52,Problem Solving I,Mr. Muhammad Ahmad,BSCS-3A,90,False,Thursday,08:00,09:30,B-307 (DLD),LECTURE
+53,Application of ICT Lab,Mr. Talha Tariq,BSSE-1A,180,True,Tuesday,09:30,12:30,Lab 4,LAB
+54,Problem Solving I,Ms. Sidra Rani,BSCS-2B,90,False,Monday,11:00,12:30,B-302,LECTURE
+55,Problem Solving I,Ms. Ayesha Majid,BSCS-1E,90,False,Wednesday,09:30,11:00,B-302,LECTURE
+56,Problem Solving I,Ms. Tuba Mansoor,BSSE-1B,90,False,Monday,11:00,12:30,B-301,LECTURE
+57,Computer Networks Lab,Ms. Kanza Zafar,"BSSE-5,6",180,True,Monday,08:00,11:00,Lab 6,LAB
+58,Computer Organization & Assembly Language Lab,Ms. Mehwish Sami,BSCS-4,180,True,Friday,08:00,11:00,Lab 6,LAB
+59,Problem Solving I,Mr. Muhammad Ayaz Farid,BSSE-3A,90,False,Thursday,11:00,12:30,A-322,LECTURE
+60,Computer Networks Lab,Mr. Muhammad Sameer Sohail,BSCS-5B,180,True,Wednesday,11:00,14:00,Lab 5,LAB
+61,Operating Systems Lab,Ms. Dua Mahmood,BSCS-5A,180,True,Monday,11:00,14:00,Lab 6,LAB
+62,Software Development, ,BSCS-7A,90,False,Thursday,09:30,11:00,B-304,LECTURE
+63,Software Development, ,BSCS-7A,90,False,Thursday,11:00,12:30,B-302,LECTURE
+64,Software Development, ,BSCS-7A,90,False,Thursday,12:30,14:00,B-105,LECTURE
+65,Digital Logic & Design Lab,Ms. Saadia Aziz,BSCS-2A,180,True,Wednesday,08:00,11:00,Lab 6,LAB
+66,Applied Physics Lab,Ms. Hira Ateeq,BSCS-1A,180,True,Wednesday,12:30,15:30,Lab 3,LAB
+67,Applied Physics Lab,Ms. Rimsha Anwar,BSCS-1C,180,True,Wednesday,11:00,14:00,Lab 6,LAB
+68,Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1B,90,False,Tuesday,08:00,09:30,B-105,LECTURE
+69,Discrete Structures,CS Faculty 2,BSCS-1B,90,False,Monday,11:00,12:30,B-306,LECTURE
+70,Application of ICT,CS Faculty 1,BSCS-1C,90,False,Wednesday,09:30,11:00,B-306,LECTURE
+71,Communication Skills,Ms. Fatima Zahid,BSCS-3B,90,False,Monday,11:00,12:30,A-317,LECTURE
+72,Multivariate Calculus,Math Faculty 2,BSCS-3B,90,False,Monday,09:30,11:00,A-322,LECTURE
+73,Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1B,90,False,Wednesday,12:30,14:00,A-321,LECTURE
+74,Discrete Structures,Ms. Tuba Mansoor,BSSE-1B,90,False,Monday,12:30,14:00,A-408,LECTURE
+75,Application of ICT,Ms. Hijab Sahar,"BSDS-1,BSCGV-1",90,False,Wednesday,11:00,12:30,A-408,LECTURE
+76,French Language,Ms. Muqadas Shahzadi,BSCS-7,90,False,Thursday,09:30,11:00,B-305,LECTURE
+77,Application of ICT,Mr. Talha Tariq,BSSE-1A,90,False,Monday,12:30,14:00,B-307 (DLD),LECTURE
+78,Application of ICT,CY Faculty,BSCY-1,90,False,Wednesday,08:00,09:30,B-105,LECTURE
+79,Professional Practices,Ms. Sidra Rani,BSCS-8,90,False,Monday,12:30,14:00,B-104,LECTURE
+80,Distributed Computing,Dr. Asif Nauman,BSCS-7C,90,False,Thursday,09:30,11:00,A-322,LECTURE
+81,Application of ICT,CS Faculty 1,BSCS-1A,90,False,Wednesday,11:00,12:30,B-307 (DLD),LECTURE
+82,Discrete Structures,CY Faculty,BSCS-1D,90,False,Wednesday,09:30,11:00,B-104,LECTURE
+83,Programming Fundamentals,Mr. Muhammad Haroon,BSCS-1D,90,False,Monday,09:30,11:00,B-304,LECTURE
+84,Discrete Structures,IT Faculty,BSCS-2B,90,False,Tuesday,09:30,11:00,B-306,LECTURE
+85,Information Security,Mr. Waqas Ahmad,BSCS-7B,90,False,Monday,09:30,11:00,B-301,LECTURE
+86,Functional English,Ms. Hira Rafique,BSIT-1,90,False,Thursday,12:30,14:00,B-301,LECTURE
+87,Programming Fundamentals,Dr. Aumme Hani,BSIT-1,90,False,Thursday,09:30,11:00,A-320,LECTURE
+88,Artificial Intelligence,Dr. Ayesha Kashif,BSCS-6,90,False,Wednesday,12:30,14:00,B-307 (DLD),LECTURE
+89,Discrete Structures,IT Faculty,BSIT-1,90,False,Tuesday,11:00,12:30,B-305,LECTURE
+90,"Health, Nutrition and Safety",HND Faculty,BSCS-7,90,False,Thursday,12:30,14:00,B-302,LECTURE
+91,Pre-Calculus-2,Math Faculty 3,BSCS-2,90,False,Monday,09:30,11:00,A-321,LECTURE
+92,Computer Architecture,Mr. Khawar Iqbal,BSCS-3A,90,False,Wednesday,08:00,09:30,B-304,LECTURE
+93,Linear Algebra,Math Faculty 1,BSCS-3A,90,False,Monday,14:00,15:30,B-104,LECTURE
+94,Communication Skills,Ms. Fatima Zahid,BSCS-3A,90,False,Monday,12:30,14:00,A-317,LECTURE
+95,Information Security,Mr. Waqas Ahmad,BSCS-7A,90,False,Monday,11:00,12:30,B-304,LECTURE
+96,Digital Marketing,Business Faculty,BSCS-7,90,False,Friday,08:00,09:30,A-321,LECTURE
+97,Programming Fundamentals,Ms. Ayesha Majid,BSCS-1E,90,False,Wednesday,11:00,12:30,B-302,LECTURE
+98,Functional English,English Faculty,BSCS-1E,90,False,Thursday,09:30,11:00,B-306,LECTURE
+99,Database Systems,Dr. Muhammad Yasin,BSSE-4,90,False,Thursday,14:00,15:30,A-321,LECTURE
+100,Site Reliability Engineering,Ms. Uzma Kiran,BSSE-6,90,False,Wednesday,11:00,12:30,B-301,LECTURE
+101,Software Design & Architecture,Dr. Muhammad Yasin,"BSSE-5,6",90,False,Thursday,08:00,09:30,B-304,LECTURE
+102,Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3A,90,False,Tuesday,14:00,15:30,B-301,LECTURE
+103,Computer Architecture,Ms. Kanza Zafar,BSSE-3A,90,False,Tuesday,08:00,09:30,B-306,LECTURE
+104,Linear Algebra,Math Faculty 1,BSSE-3A,90,False,Monday,08:00,09:30,A-408,LECTURE
+105,Linear Algebra,Math Faculty 3,BSSE-3B,90,False,Monday,11:00,12:30,A-321,LECTURE
+106,Pre-Calculus-1,Math Faculty 3,BSCS-1,90,False,Monday,12:30,14:00,A-321,LECTURE
+107,Database Systems,Mr. Asim Mansha,BSCS-4,90,False,Wednesday,11:00,12:30,A-321,LECTURE
+108,Computer Organization & Assembly Language,Dr. Jamal Uddin,BSCS-4,90,False,Monday,14:00,15:30,B-307 (DLD),LECTURE
+109,Design Principles & Practices I,CGV Faculty,"BSCGV-2,3",90,False,Thursday,12:30,14:00,A-317,LECTURE
+110,Pre-Calculus-1,PC Faculty 4,BSDS-1,90,False,Thursday,12:30,14:00,B-305,LECTURE
+111,Discrete Structures,Ms. Tuba Mansoor,BSSE-2,90,False,Monday,14:00,15:30,B-301,LECTURE
+112,Advanced Computer Programming,CS Faculty 3,BSCS-5A,90,False,Thursday,14:00,15:30,B-105,LECTURE
+113,Operating Systems,Ms. Dua Mahmood,BSCS-5B,90,False,Wednesday,08:00,09:30,B-104,LECTURE
+114,Computer Networks,Mr. Ahsan Imtiaz,BSCS-5B,90,False,Thursday,08:00,09:30,B-305,LECTURE
+115,Formal Methods,Ms. Nadia Qureshi,"BSSE-5,6",90,False,Monday,14:00,15:30,B-303,LECTURE
+116,Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5B,90,False,Thursday,09:30,11:00,B-105,LECTURE
+117,Digital Logic & Design,Ms. Saadia Aziz,BSCS-2A,180,True,Thursday,11:00,14:00,Lab 1,LAB
+118,Technical & Business Writing,Ms. Mahwish Aslam,BSCS-4,90,False,Monday,09:30,11:00,A-320,LECTURE
+119,Problem Solving I,Ms. Atika Islam,BSCS-1C,90,False,Monday,14:00,15:30,B-306,LECTURE
+120,Problem Solving I,Ms. Zarmina Jahangir,BSCS-1A,90,False,Tuesday,09:30,11:00,A-408,LECTURE
+121,Mobile Application Development Lab,Mr. Muhammad Haroon,BSCS-6,180,True,Tuesday,09:30,12:30,Lab 3,LAB
+122,Problem Solving I,Ms. Fatima Shahzad,BSCY-1,90,False,Thursday,11:00,12:30,B-303,LECTURE
+123,Problem Solving I,Mr. Abdul Raheem Aleem,BSSE-1A,90,False,Monday,11:00,12:30,B-105,LECTURE
+124,Web Programming Lab,Mr. Muhammad Mohsin,BSSE-4,180,True,Tuesday,09:30,12:30,Lab 5,LAB
+125,Problem Solving I,Dr. Awais Sattar,"BSDS-1,BSCGV-1,2,3",90,False,Thursday,09:30,11:00,A-317,LECTURE
+126,Application of ICT ,Mr. Talha Tariq,BSSE-1B,180,False,Monday,08:00,11:00,B-305,LECTURE
+127,Problem Solving I,Mr. Muhammad Ayaz Farid,BSSE-3B,90,False,Thursday,12:30,14:00,A-320,LECTURE
+128,Problem Solving I,Ms. Fatima Shahzad,BSCS-2A,90,False,Friday,09:30,11:00,A-317,LECTURE
+129,Problem Solving I,Mr. Muhammad Fawad,BSSE-2,90,False,Wednesday,11:00,12:30,B-306,LECTURE
+130,Problem Solving I,Ms. Mahjabeen Sami,BSCS-3C,90,False,Thursday,09:30,11:00,B-301,LECTURE
+131,Computer Networks Lab,Mr. Muhammad Sameer Sohail,BSCS-5A,180,True,Thursday,08:00,11:00,Lab 5,LAB
+132,Application of ICT Lab,CS Faculty 6,BSCS-1E,180,True,Monday,13:30,16:30,Lab 3,LAB
+133,RCST Computer Lab,,,180,True,Monday,08:00,11:00,Lab 1,LAB
+134,Software Development,,BSCS-7B,90,False,Monday,14:00,15:30,A-320,LECTURE
+135,Software Development,,BSCS-7B,90,False,Tuesday,11:00,12:30,A-320,LECTURE
+136,Software Development,,BSCS-7B,90,False,Tuesday,12:30,14:00,A-320,LECTURE
+137,Digital Logic & Design Lab,Ms. Saadia Aziz,BSCS-2B,180,True,Thursday,08:00,11:00,Lab 2,LAB
+138,Applied Physics Lab,Ms. Hira Ateeq,BSCS-1A,180,True,Thursday,08:00,11:00,Lab 6,LAB
+139,Applied Physics Lab,Ms. Rimsha Anwar,BSCS-1C,180,True,Thursday,11:00,14:00,Lab 3,LAB
+140,Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1B,90,False,Tuesday,11:00,12:30,B-105,LECTURE
+141,Functional English,Mr. Muhammad Faraz,BSCS-1A,90,False,Wednesday,08:00,09:30,B-305,LECTURE
+142,Programming Fundamentals,Ms. Atika Islam,BSCS-1C,90,False,Tuesday,11:00,12:30,B-304,LECTURE
+143,Functional English,Ms. Mahwish Aslam,BSCS-1C,90,False,Monday,11:00,12:30,A-320,LECTURE
+144,Distributed Computing,Dr. Asif Nauman,BSCS-7B,90,False,Thursday,08:00,09:30,B-303,LECTURE
+145,Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7B,90,False,Wednesday,11:00,12:30,B-105,LECTURE
+146,Applied Physics,Ms. Hira Ateeq,BSCS-1B,90,False,Thursday,11:00,12:30,A-408,LECTURE
+147,Advanced Computer Programming,Ms. Uzma Kiran,BSSE-4,90,False,Wednesday,12:30,14:00,B-301,LECTURE
+148,Applied Physics,Ms. Rimsha Anwar,BSCS-1D,90,False,Thursday,09:30,11:00,A-321,LECTURE
+149,Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7C,90,False,Wednesday,12:30,14:00,B-105,LECTURE
+150,Information Security,Mr. Waqas Ahmad,BSCS-7C,90,False,Monday,12:30,14:00,B-301,LECTURE
+151,Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1A,90,False,Wednesday,14:00,15:30,A-321,LECTURE
+152,Functional English,Ms. Fatima Zahid,BSSE-1A,90,False,Monday,14:00,15:30,A-317,LECTURE
+153,Discrete Structures,Ms. Ayesha Majid,BSCS-1E,90,False,Wednesday,12:30,14:00,B-302,LECTURE
+154,Application of ICT,CS Faculty 6,BSCS-1E,90,False,Thursday,12:30,14:00,B-303,LECTURE
+155,Applied Physics,Mr. Tasawar Abbas,BSSE-1B,90,False,Thursday,09:30,11:00,B-302,LECTURE
+156,Programming Fundamentals,Dr. Ayesha Kashif,BSCY-1,90,False,Wednesday,14:00,15:30,B-307 (DLD),LECTURE
+157,Functional English,Ms. Mahwish Aslam,BSCY-1,90,False,Monday,12:30,14:00,A-320,LECTURE
+158,Compiler Construction,Dr. Jamal Uddin,BSCS-8,90,False,Tuesday,09:30,11:00,B-305,LECTURE
+159,Applied Physics,Ms. Maiza Akhter,"BSDS-1,BSCGV-1,2,3",90,False,Thursday,08:00,09:30,B-306,LECTURE
+160,Advanced Computer Programming,CS Faculty 3,BSCS-5B,90,False,Thursday,11:00,12:30,B-306,LECTURE
+161,Applied Physics,Dr. Atiq Ur Rehman,BSIT-1,90,False,Friday,08:00,09:30,A-322,LECTURE
+162,Technopreneurship,Mr. Ahsan Imtiaz,BSCS-6,90,False,Thursday,09:30,11:00,B-104,LECTURE
+163,Communication Skills,Ms. Fatima Zahid,BSCS-3A,90,False,Tuesday,08:00,09:30,A-317,LECTURE
+164,Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3A,90,False,Tuesday,14:00,15:30,A-322,LECTURE
+165,Multivariate Calculus,Math Faculty 2,BSCS-3A,90,False,Monday,11:00,12:30,A-322,LECTURE
+166,Software Engineering,Ms. Atika Islam,BSCS-4,90,False,Monday,11:00,12:30,B-307 (DLD),LECTURE
+167,Technical & Business Writing,Ms. Mahwish Aslam,"BSSE-4,BSCGV-3",90,False,Monday,14:00,15:30,A-321,LECTURE
+168,Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3A,90,False,Tuesday,11:00,12:30,B-301,LECTURE
+169,Software Engineering,Mr. Muhammad Fawad,BSSE-3A,90,False,Wednesday,12:30,14:00,B-306,LECTURE
+170,Computer Architecture,Ms. Kanza Zafar,BSSE-3B,90,False,Monday,12:30,14:00,B-302,LECTURE
+171,Operating Systems,Ms. Dua Mahmood,BSCS-5A,90,False,Tuesday,09:30,11:00,B-307 (DLD),LECTURE
+172,Theory of Automata,Dr. Jamal Uddin,BSCS-6,90,False,Monday,12:30,14:00,B-305,LECTURE
+173,Artificial Intelligence,Dr. Ayesha Kashif,BSCS-6,90,False,Thursday,08:00,09:30,B-104,LECTURE
+174,Probability & Statistics,Stats Faculty,BSSE-2,90,False,Wednesday,08:00,09:30,B-306,LECTURE
+175,Communication Skills,Ms. Fatima Zahid,BSCS-3B,90,False,Tuesday,09:30,11:00,A-317,LECTURE
+176,Linear Algebra,Math Faculty 1,BSCS-3C,90,False,Monday,09:30,11:00,A-408,LECTURE
+177,Discrete Structures,Ms. Hijab Sahar,BSCS-2A,90,False,Wednesday,12:30,14:00,A-408,LECTURE
+178,Object Oriented Programming,Ms. Javaria Abid,BSCS-2A,90,False,Wednesday,14:00,15:30,A-408,LECTURE
+179,Computer Networks,Ms. Kanza Zafar,"BSSE-5,6",90,False,Monday,11:00,12:30,B-305,LECTURE
+180,Pre-Calculus-1,PC Faculty 2,BSIT-1,90,False,Friday,09:30,11:00,A-321,LECTURE
+181,Software Requirement Engineering,Ms. Nadia Qureshi,BSSE-4,90,False,Tuesday,08:00,09:30,B-304,LECTURE
+182,Computer Architecture,Mr. Khawar Iqbal,BSCS-3C,90,False,Wednesday,11:00,12:30,B-303,LECTURE
+183,Operating Systems,Ms. Nadia Qureshi,BSSE-5,90,False,Tuesday,09:30,11:00,B-302,LECTURE
+184,Digital Logic & Design,Ms. Saadia Aziz,BSCS-2B,180,True,Friday,08:00,11:00,Lab 1,LAB
+185,Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3B,90,False,Tuesday,12:30,14:00,B-302,LECTURE
+186,Software Engineering,Mr. Muhammad Fawad,BSSE-3B,90,False,Wednesday,14:00,15:30,B-305,LECTURE
+187,Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5A,90,False,Thursday,11:00,12:30,B-301,LECTURE
+188,Computer Networks,Dr. Muhammad Jasim Saeed,BSCS-5A,90,False,Friday,09:30,11:00,A-322,LECTURE
+189,Distributed Computing,Dr. Sheheryar Malik,BSCS-7A,90,False,Thursday,14:00,15:30,B-301,LECTURE
+190,Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3B,90,False,Wednesday,08:00,09:30,A-321,LECTURE
+191,Computer Architecture,Mr. Khawar Iqbal,BSCS-3B,90,False,Wednesday,12:30,14:00,B-303,LECTURE
+192,Programming Fundamentals Lab,Dr. Aumme Hani,BSIT-1,180,True,Wednesday,11:00,14:00,Lab 2,LAB
+193,Programming Fundamentals Lab,Ms. Madeeha Kanwal,BSSE-1B,180,True,Tuesday,11:00,14:00,Lab 1,LAB
+194,Programming Fundamentals Lab,Mr. Muhammad Sameer Sohail,BSCS-1D,180,True,Thursday,11:00,14:00,Lab 2,LAB
+195,Object Oriented Programming Lab,Ms. Javaria Abid,BSCS-2B,180,True,Wednesday,08:00,11:00,Lab 5,LAB
+196,Programming Fundamentals Lab,Ms. Zarmina Jahangir,BSCS-1B,180,True,Monday,08:00,11:00,Lab 3,LAB
+197,Software Design & Architecture Lab,Dr. Muhammad Yasin,"BSSE-5,6",180,True,Thursday,11:00,14:00,Lab 4,LAB
+198,Application of ICT Lab,CY Faculty,BSCY-1,180,True,Tuesday,11:00,14:00,Lab 6,LAB
+199,Application of ICT Lab,Ms. Mahjabeen Sami,BSCS-1A,180,True,Friday,08:00,11:00,Lab 2,LAB
+200,Operating Systems Lab,Ms. Dua Mahmood,BSCS-5B,180,True,Tuesday,11:00,14:00,Lab 2,LAB
+201,Application of ICT Lab,Ms. Mehwish Sami,BSCS-1C,180,True,Friday,11:00,14:00,Lab 6,LAB
+202,Application of ICT Lab,Ms. Hijab Sahar,"BSDS-1,BSCGV-1",180,True,Wednesday,08:00,11:00,Lab 4,LAB
+203,Data Structures & Algorithms Lab,Mr. Asim Mansha,BSCS-3C,180,True,Wednesday,08:00,11:00,Lab 2,LAB
+204,Web Programming Lab,Mr. Muhammad Haroon,BSCS-4,180,True,Wednesday,08:00,11:00,Lab 1,LAB
+205,Design Principles & Practices I Lab,CGV Faculty,"BSCGV-2,3",180,True,Wednesday,11:00,14:00,Lab 1,LAB
+206,RCST Computer Lab,,,180,True,Monday,11:00,14:00,Lab 1,LAB
+207,Software Development,,BSCS-7C,90,False,Tuesday,14:00,15:30,A-320,LECTURE
+208,Software Development,,BSCS-7C,90,False,Wednesday,08:00,09:30,A-320,LECTURE
+209,Software Development,,BSCS-7C,90,False,Wednesday,09:30,11:00,A-320,LECTURE
+210,Applied Physics Lab,Physics Faculty,BSCS-1E,180,True,Friday,13:30,16:30,Lab 2,LAB
+211,Applied Physics Lab,Mr. Tasawar Abbas,BSSE-1A,180,True,Thursday,11:00,14:00,Lab 6,LAB
+212,Applied Physics,Ms. Hira Ateeq,BSCS-1A,90,False,Thursday,12:30,14:00,A-321,LECTURE
+213,Communication Skills,Ms. Fatima Zahid,BSCS-3C,90,False,Tuesday,11:00,12:30,A-317,LECTURE
+214,Applied Physics,Ms. Rimsha Anwar,BSCS-1C,90,False,Thursday,08:00,09:30,B-302,LECTURE
+215,Object Oriented Programming,Ms. Javaria Abid,BSCS-2B,90,False,Wednesday,12:30,14:00,B-104,LECTURE
+216,Probability & Statistics,Stats Faculty,BSCS-2B,90,False,Wednesday,11:00,12:30,B-305,LECTURE
+217,Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1B,90,False,Tuesday,12:30,14:00,B-301,LECTURE
+218,Functional English,Mr. Muhammad Faraz,BSCS-1B,90,False,Wednesday,11:00,12:30,B-304,LECTURE
+219,Programming Fundamentals,Mr. Muhammad Haroon,BSCS-1D,90,False,Monday,12:30,14:00,B-306,LECTURE
+220,Functional English,Mr. Muhammad Faraz,BSCS-1D,90,False,Wednesday,12:30,14:00,B-304,LECTURE
+221,Data Structures & Algorithms,Mr. Asim Mansha,BSCS-3C,90,False,Wednesday,12:30,14:00,A-320,LECTURE
+222,Multivariate Calculus,Math Faculty 2,BSCS-3C,90,False,Monday,12:30,14:00,A-322,LECTURE
+223,Discrete Structures,Ms. Tuba Mansoor,BSSE-1A,90,False,Tuesday,08:00,09:30,B-302,LECTURE
+224,Communication Skills,Ms. Fatima Zahid,BSSE-2,90,False,Tuesday,12:30,14:00,A-317,LECTURE
+225,Applied Physics,Ms. Maiza Akhter,BSCY-1,90,False,Thursday,09:30,11:00,B-303,LECTURE
+226,Linear Algebra,Math Faculty 3,BSSE-3B,90,False,Monday,14:00,15:30,A-322,LECTURE
+227,Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3B,90,False,Wednesday,08:00,09:30,A-408,LECTURE
+228,Functional English,Ms. Fatima Zahid,"BSDS-1,BSCGV-1",90,False,Tuesday,14:00,15:30,A-317,LECTURE
+229,Linear Algebra,Math Faculty 1,BSCS-3B,90,False,Tuesday,11:00,12:30,B-104,LECTURE
+230,Discrete Structures,Ms. Tuba Mansoor,BSSE-1B,90,False,Tuesday,09:30,11:00,B-105,LECTURE
+231,Functional English,Ms. Mahwish Aslam,BSSE-1B,90,False,Tuesday,08:00,09:30,A-320,LECTURE
+232,French Language,Ms. Muqadas Shahzadi,BSCS-7,90,False,Thursday,11:00,12:30,B-304,LECTURE
+233,Distributed Computing,Dr. Asif Nauman,BSCS-7C,90,False,Thursday,11:00,12:30,B-104,LECTURE
+234,Technical & Business Writing,Ms. Mahwish Aslam,"BSSE-4,BSCGV-3",90,False,Tuesday,09:30,11:00,A-320,LECTURE
+235,Database Systems,Dr. Muhammad Yasin,BSSE-4,90,False,Friday,08:00,09:30,A-320,LECTURE
+236,Professional Practices,Ms. Sidra Rani,BSCS-8,90,False,Monday,14:00,15:30,B-302,LECTURE
+237,"Health, Nutrition and Safety",HND Faculty,BSCS-7,90,False,Thursday,14:00,15:30,B-104,LECTURE
+238,Computer Architecture,Mr. Khawar Iqbal,BSCS-3A,90,False,Wednesday,14:00,15:30,B-302,LECTURE
+239,Linear Algebra,Math Faculty 1,BSCS-3A,90,False,Tuesday,12:30,14:00,B-105,LECTURE
+240,Probability & Statistics,Stats Faculty,BSCS-2B,90,False,Wednesday,14:00,15:30,B-304,LECTURE
+241,Digital Marketing,Business Faculty,BSCS-7,90,False,Friday,09:30,11:00,A-320,LECTURE
+242,Pre-Calculus-2,Math Faculty 3,BSCS-2,90,False,Tuesday,08:00,09:30,A-321,LECTURE
+243,Graph Theory,Ms. Sidra Rani,BSCS-5A,90,False,Tuesday,08:00,09:30,B-303,LECTURE
+244,Operating Systems,Ms. Dua Mahmood,BSCS-5A,90,False,Wednesday,09:30,11:00,A-408,LECTURE
+245,Graph Theory,Ms. Sidra Rani,BSCS-5B,90,False,Tuesday,09:30,11:00,B-301,LECTURE
+246,Probability & Statistics,Stats Faculty,BSSE-2,90,False,Wednesday,12:30,14:00,B-305,LECTURE
+247,Programming Fundamentals,Dr. Awais Sattar,"BSDS-1,BSCGV-2",90,False,Thursday,11:00,12:30,A-317,LECTURE
+248,Database Systems,Mr. Asim Mansha,BSCS-4,90,False,Wednesday,14:00,15:30,A-320,LECTURE
+249,Calculus and Analytic Geometry,Math Faculty 2,BSCGV-2,90,False,Monday,14:00,15:30,A-408,LECTURE
+250,Software Engineering,Ms. Atika Islam,BSCS-4,90,False,Monday,12:30,14:00,B-304,LECTURE
+251,Technical & Business Writing,Ms. Mahwish Aslam,BSCS-4,90,False,Tuesday,11:00,12:30,A-321,LECTURE
+252,Pre-Calculus-1,Math Faculty 3,BSCS-1,90,False,Tuesday,09:30,11:00,A-321,LECTURE
+253,Programming Fundamentals,Dr. Aumme Hani,BSIT-1,90,False,Thursday,11:00,12:30,A-321,LECTURE
+254,Functional English,Ms. Hira Rafique,BSIT-1,90,False,Thursday,14:00,15:30,A-408,LECTURE
+255,Computer Architecture,Ms. Kanza Zafar,BSSE-3A,90,False,Tuesday,12:30,14:00,B-303,LECTURE
+256,Pre-Calculus-1,PC Faculty 3,BSCY-1,90,False,Friday,08:00,09:30,B-105,LECTURE
+257,Object Oriented Programming,Ms. Uzma Kiran,"BSSE-2,BSCGV-3",90,False,Wednesday,14:00,15:30,B-105,LECTURE
+258,Formal Methods,Ms. Nadia Qureshi,"BSSE-5,6",90,False,Tuesday,11:00,12:30,B-302,LECTURE
+259,Multivariate Calculus,Math Faculty 2,BSCS-3B,90,False,Tuesday,08:00,09:30,A-322,LECTURE
+260,Computer Networks,Ms. Kanza Zafar,"BSSE-5,6",90,False,Tuesday,09:30,11:00,B-304,LECTURE
+261,Web Engineering,Mr. Talha Tariq,"BSSE-5,6",90,False,Tuesday,12:30,14:00,B-306,LECTURE
+262,Information Security,Mr. Waqas Ahmad,BSCS-7B,90,False,Tuesday,08:00,09:30,B-305,LECTURE
+263,Digital Logic & Design,Ms. Saadia Aziz,BSCS-2A,180,True,Friday,11:00,14:00,Lab 1,LAB
+264,Probability & Statistics,Stats Faculty,BSCS-2A,90,False,Thursday,14:00,15:30,A-317,LECTURE
+265,Blockchain Technologies,Mr. Mudassar Rehman,BSCS-6,90,False,Monday,11:00,12:30,A-408,LECTURE
+266,Functional English,English Faculty,BSCS-1E,90,False,Thursday,11:00,12:30,B-305,LECTURE
+267,Programming Fundamentals Lab,Ms. Atika Islam,BSCS-1C,180,True,Tuesday,08:00,11:00,Lab 2,LAB
+268,Programming Fundamentals Lab,Ms. Zarmina Jahangir,BSCS-1A,180,True,Monday,11:00,14:00,Lab 3,LAB
+269,Application of ICT Lab,Ms. Mehwish Sami,BSCS-1D,180,True,Tuesday,13:30,16:30,Lab 1,LAB
+270,Programming Fundamentals Lab,Ms. Fatima Shahzad,BSCY-1,180,True,Thursday,13:30,16:30,Lab 1,LAB
+271,Programming Fundamentals Lab,Ms. Madeeha Kanwal,BSSE-1A,180,True,Wednesday,09:30,12:30,Lab 3,LAB
+272,Artificial Intelligence Lab,Ms. Mahjabeen Sami,BSCS-6,180,True,Thursday,12:30,15:30,Lab 5,LAB
+273,Data Structures & Algorithms Lab,Mr. Abdul Raheem Aleem,BSSE-3A,180,True,Monday,12:30,15:30,Lab 4,LAB
+274,Application of ICT Lab,Ms. Mahjabeen Sami,BSCS-1B,180,True,Friday,11:00,14:00,Lab 2,LAB
+275,Advanced Computer Programming Lab,Ms. Uzma Kiran,BSSE-4,180,True,Tuesday,12:30,15:30,Lab 3,LAB
+276,Programming Fundamentals Lab,Ms. Ayesha Majid,BSCS-1E,180,True,Tuesday,12:30,15:30,Lab 4,LAB
+277,Application of ICT Lab,IT Faculty,BSIT-1,180,True,Monday,11:00,14:00,Lab 5,LAB
+278,Advanced Computer Programming Lab,Mr. Muhammad Ahmad,BSCS-5B,180,True,Friday,08:00,11:00,Lab 5,LAB
+279,RCST Computer Lab,,,180,True,Tuesday,08:00,11:00,Lab 1,LAB
+280,Distributed Computing,Dr. Sheheryar Malik,BSCS-7A,90,False,Friday,08:00,09:30,A-408,LECTURE
+281,Data Structures & Algorithms Lab,Mr. Mudassar Rehman,BSCS-3B,180,True,Monday,12:30,15:30,Lab 2,LAB
+282,Software Development,,BSCS-8,90,False,Wednesday,11:00,12:30,A-317,LECTURE
+283,Software Development,,BSCS-8,90,False,Wednesday,12:30,14:00,A-317,LECTURE
+284,Software Development,,BSCS-8,90,False,Wednesday,14:00,15:30,A-317,LECTURE
+285,Applied Physics Lab,Mr. Tasawar Abbas,BSSE-1B,180,True,Friday,08:00,11:00,Lab 3,LAB
+286,Applied Physics Lab,Ms. Maiza Akhter,"BSDS-1,BSCGV-1,2,3",180,True,Friday,08:00,11:00,Lab 4,LAB
+287,Discrete Structures,CS Faculty 2,BSCS-1A,90,False,Tuesday,08:00,09:30,B-307 (DLD),LECTURE
+288,Functional English,Mr. Muhammad Faraz,BSCS-1A,90,False,Wednesday,09:30,11:00,B-304,LECTURE
+289,Functional English,Ms. Mahwish Aslam,BSCS-1C,90,False,Tuesday,12:30,14:00,A-321,LECTURE
+290,Discrete Structures,CS Faculty 2,BSCS-1C,90,False,Monday,12:30,14:00,B-303,LECTURE
+291,Functional English,Mr. Muhammad Faraz,BSCS-1B,90,False,Wednesday,14:00,15:30,B-303,LECTURE
+292,Discrete Structures,CS Faculty 2,BSCS-1B,90,False,Monday,14:00,15:30,B-305,LECTURE
+293,Web Engineering,Mr. Talha Tariq,"BSSE-5,6",90,False,Tuesday,14:00,15:30,B-105,LECTURE
+294,Discrete Structures,CY Faculty,BSCS-1D,90,False,Wednesday,11:00,12:30,A-322,LECTURE
+295,Functional English,Mr. Muhammad Faraz,BSCS-1D,90,False,Thursday,08:00,09:30,A-322,LECTURE
+296,Discrete Structures,Ms. Hijab Sahar,"BSDS-1,BSCGV-3",90,False,Wednesday,14:00,15:30,A-322,LECTURE
+297,Applied Physics,Mr. Tasawar Abbas,BSSE-1A,180,True,Friday,11:00,14:00,Lab 3,LAB
+298,Pre-Calculus-1,PC Faculty 5,BSCGV-1,90,False,Thursday,12:30,14:00,B-306,LECTURE
+299,Discrete Structures,IT Faculty,BSIT-1,90,False,Tuesday,12:30,14:00,B-307 (DLD),LECTURE
+300,Information Security,Mr. Waqas Ahmad,BSCS-7A,90,False,Monday,14:00,15:30,B-304,LECTURE
+301,Multivariate Calculus,Math Faculty 2,BSCS-3A,90,False,Tuesday,09:30,11:00,A-322,LECTURE
+302,Distributed Computing,Dr. Asif Nauman,BSCS-7B,90,False,Thursday,12:30,14:00,A-322,LECTURE
+303,Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7B,90,False,Wednesday,14:00,15:30,B-104,LECTURE
+304,Functional English,Ms. Mahwish Aslam,BSSE-1B,90,False,Tuesday,14:00,15:30,A-321,LECTURE
+305,Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1B,90,False,Thursday,08:00,09:30,A-317,LECTURE
+306,Discrete Structures,CY Faculty,BSCY-1,90,False,Wednesday,12:30,14:00,A-322,LECTURE
+307,Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7C,90,False,Thursday,08:00,09:30,A-320,LECTURE
+308,Information Security,Mr. Waqas Ahmad,BSCS-7C,90,False,Tuesday,09:30,11:00,B-303,LECTURE
+309,Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3A,90,False,Wednesday,09:30,11:00,A-321,LECTURE
+310,Linear Algebra,Math Faculty 1,BSSE-3A,90,False,Monday,11:00,12:30,B-104,LECTURE
+311,Multivariate Calculus,Math Faculty 2,BSCS-3C,90,False,Tuesday,12:30,14:00,A-408,LECTURE
+312,Linear Algebra,Math Faculty 1,BSCS-3C,90,False,Tuesday,08:00,09:30,B-104,LECTURE
+313,Pre-Calculus-2,Math Faculty 3,BSSE-2,90,False,Tuesday,11:00,12:30,A-322,LECTURE
+314,College Algebra,Math Faculty 3,BSCGV-1,90,False,Tuesday,12:30,14:00,A-322,LECTURE
+315,Drawing I Lab,CGV Faculty,"BSCGV-1,2",180,True,Thursday,08:00,11:00,Lab 3,LAB
+316,Discrete Structures,Ms. Ayesha Majid,BSCS-1E,90,False,Wednesday,14:00,15:30,B-301,LECTURE
+317,Applied Physics,Physics Faculty,BSCS-1E,180,True,Thursday,13:30,16:30,Lab 2,LAB
+318,Functional English,Ms. Fatima Zahid,BSSE-1A,90,False,Wednesday,08:00,09:30,A-317,LECTURE
+319,Computer Architecture,Mr. Khawar Iqbal,BSCS-3C,90,False,Thursday,08:00,09:30,A-321,LECTURE
+320,Computer Architecture,Ms. Kanza Zafar,BSSE-3B,90,False,Tuesday,11:00,12:30,B-303,LECTURE
+321,Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3B,90,False,Wednesday,11:00,12:30,A-320,LECTURE
+322,Discrete Structures,IT Faculty,BSCS-2B,90,False,Tuesday,14:00,15:30,B-302,LECTURE
+323,Digital Logic & Design,Ms. Saadia Aziz,BSCS-2B,180,True,Monday,13:30,16:30,Lab 1,LAB
+324,Probability & Statistics,Stats Faculty,BSCS-2A,90,False,Friday,08:00,09:30,A-317,LECTURE
+325,Technopreneurship,Mr. Ahsan Imtiaz,BSCS-6,90,False,Thursday,11:00,12:30,B-105,LECTURE
+326,Blockchain Technologies,Mr. Mudassar Rehman,BSCS-6,90,False,Tuesday,08:00,09:30,A-408,LECTURE
+327,Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5B,90,False,Thursday,14:00,15:30,A-322,LECTURE
+328,Computer Networks,Mr. Ahsan Imtiaz,BSCS-5B,90,False,Thursday,12:30,14:00,A-408,LECTURE
+329,Programming Fundamentals Lab,Dr. Awais Sattar,"BSDS-1,BSCGV-2",180,True,Tuesday,12:30,15:30,Lab 5,LAB
+330,Operating Systems Lab,Ms. Nadia Qureshi,BSSE-5,180,True,Monday,08:00,11:00,Lab 5,LAB
+331,Object Oriented Programming Lab,Ms. Javaria Abid,BSCS-2A,180,True,Thursday,08:00,11:00,Lab 1,LAB
+332,Database Systems Lab,Mr. Muhammad Ayaz Farid,BSSE-4,180,True,Thursday,08:00,11:00,Lab 4,LAB
+333,Communication Skills,Ms. Fatima Zahid,BSSE-2,90,False,Wednesday,09:30,11:00,A-317,LECTURE
+334,Object Oriented Programming Lab,Mr. Muhammad Ayaz Farid,"BSSE-2,BSCGV-3",180,True,Wednesday,11:00,14:00,Lab 4,LAB
+335,Data Structures & Algorithms Lab,Mr. Abdul Raheem Aleem,BSSE-3B,180,True,Monday,08:00,11:00,Lab 4,LAB
+336,Data Structures & Algorithms Lab,Mr. Mudassar Rehman,BSCS-3A,180,True,Monday,08:00,11:00,Lab 2,LAB
+337,Linear Algebra,Math Faculty 1,BSCS-3B,90,False,Tuesday,14:00,15:30,A-408,LECTURE
+338,Problem Solving I,Mr. Muhammad Sameer Sohail,BSCS-3B,90,False,Thursday,14:00,15:30,A-320,LECTURE
+339,Database Systems Lab,Mr. Asim Mansha,BSCS-4,180,True,Tuesday,08:00,11:00,Lab 6,LAB
+340,Computer Organization & Assembly Language,Dr. Jamal Uddin,BSCS-4,90,False,Tuesday,12:30,14:00,B-304,LECTURE
+341,Advanced Computer Programming Lab,Mr. Muhammad Ahmad,BSCS-5A,180,True,Friday,11:00,14:00,Lab 5,LAB
+342,Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5A,90,False,Thursday,12:30,14:00,B-104,LECTURE
+343,Applied Physics Lab,Ms. Maiza Akhter,BSCY-1,180,True,Friday,11:00,14:00,Lab 4,LAB
+344,Applied Physics Lab,Dr. Atiq Ur Rehman,BSIT-1,180,True,Friday,13:30,16:30,Lab 1,LAB
+345,Islamic Studies,Ms. Tahira Ramzan,BSCS-2A,120,False,Friday,14:00,16:00,A-317,LECTURE
+346,Islamic Studies,Tahira Ramzan,BSCS-2B,120,False,Thursday,13:30,15:30,B-307 (DLD),LECTURE
+347,Islamic Studies,Ms. Ammara Abbas,BSSE-2,120,False,Thursday,14:00,16:00,B-302,LECTURE
+348,Family Life in 21st Century,Ammara Abbas,BSCS-8,120,False,Thursday,14:00,16:00,B-303,LECTURE
+349,Intro to Hadith & Seerah,Bushra Ghafoor,BSCS-4,120,False,Thursday,09:30,11:30,B-307 (DLD),LECTURE
+350,Intro to Hadith & Seerah,Bushra Ghafoor,BSSE-4,120,False,Thursday,11:30,13:30,B-307 (DLD),LECTURE

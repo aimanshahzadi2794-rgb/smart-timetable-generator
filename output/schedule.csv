@@ -1,0 +1,351 @@
+course,teacher,section,type,day,slot,room,room_type
+Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1A,Lecture,Thursday,13,B-303,LECTURE
+Discrete Structures,CS Faculty 2,BSCS-1A,Lecture,Tuesday,15,A-321,LECTURE
+Programming Fundamentals,Ms. Atika Islam,BSCS-1C,Lecture,Tuesday,8,B-307 (DLD),LECTURE
+Discrete Structures,CS Faculty 2,BSCS-1C,Lecture,Friday,8,B-304,LECTURE
+Compiler Construction,Dr. Jamal Uddin,BSCS-8,Lecture,Thursday,2,B-307 (DLD),LECTURE
+Application of ICT,CS Faculty 1,BSCS-1B,Lecture,Wednesday,1,A-322,LECTURE
+Mobile Application Development,Mr. Muhammad Haroon,BSCS-6,Lecture,Wednesday,6,B-305,LECTURE
+Application of ICT,CS Faculty 1,BSCS-1D,Lecture,Friday,12,A-320,LECTURE
+Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3B,Lecture,Monday,12,A-322,LECTURE
+Software Engineering,Mr. Muhammad Fawad,BSSE-3B,Lecture,Friday,14,A-408,LECTURE
+Application of ICT,Mr. Talha Tariq,BSSE-1B,Lecture,Monday,6,A-322,LECTURE
+Web Programming,Mr. Muhammad Mohsin,BSSE-4,Lecture,Tuesday,7,B-307 (DLD),LECTURE
+Application of ICT,IT Faculty,BSIT-1,Lecture,Thursday,4,B-307 (DLD),LECTURE
+Data Structures & Algorithms,Mr. Asim Mansha,BSCS-3C,Lecture,Monday,5,B-307 (DLD),LECTURE
+Communication Skills,Ms. Fatima Zahid,BSCS-3C,Lecture,Friday,8,B-301,LECTURE
+Discrete Structures,Ms. Tuba Mansoor,BSSE-1A,Lecture,Thursday,1,B-307 (DLD),LECTURE
+Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1A,Lecture,Wednesday,13,B-305,LECTURE
+Computer Networks,Dr. Jasim Saeed,BSCS-5A,Lecture,Friday,5,B-306,LECTURE
+Graph Theory,Ms. Sidra Rani,BSCS-5A,Lecture,Wednesday,10,A-408,LECTURE
+Programming Fundamentals,Dr. Ayesha Kashif,BSCY-1,Lecture,Friday,12,A-408,LECTURE
+Functional English,Ms. Mahwish Aslam,BSCY-1,Lecture,Tuesday,10,B-304,LECTURE
+Operating Systems,Ms. Dua Mahmood,BSCS-5B,Lecture,Wednesday,5,A-408,LECTURE
+Discrete Structures,CY Faculty,BSCY-1,Lecture,Thursday,1,A-320,LECTURE
+Calculus and Analytic Geometry,Math Faculty 2,BSCGV-2,Lecture,Thursday,9,B-105,LECTURE
+Web Programming,Mr. Muhammad Haroon,BSCS-4,Lecture,Monday,5,A-322,LECTURE
+Functional English,Ms. Fatima Zahid,"BSDS-1,BSCGV-1",Lecture,Thursday,6,B-302,LECTURE
+Programming Fundamentals,Dr. Awais Sattar,"BSDS-1,BSCGV-2",Lecture,Friday,15,A-317,LECTURE
+College Algebra,Math Faculty 3,BSCGV-1,Lecture,Thursday,16,B-306,LECTURE
+Discrete Structures,Ms. Hijab Sahar,"BSDS-1,BSCGV-3",Lecture,Wednesday,5,B-307 (DLD),LECTURE
+Drawing I,CGV Faculty,"BSCGV-1,2",Lecture,Wednesday,15,A-320,LECTURE
+Theory of Automata,Dr. Jamal Uddin,BSCS-6,Lecture,Monday,13,B-301,LECTURE
+Object Oriented Programming,Ms. Javaria Abid,BSCS-2B,Lecture,Thursday,6,A-317,LECTURE
+Object Oriented Programming,Ms. Javaria Abid,BSCS-2A,Lecture,Friday,1,A-320,LECTURE
+Discrete Structures,Ms. Hijab Sahar,BSCS-2A,Lecture,Monday,2,B-305,LECTURE
+Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3A,Lecture,Thursday,11,B-304,LECTURE
+Software Engineering,Mr. Muhammad Fawad,BSSE-3A,Lecture,Friday,11,B-104,LECTURE
+Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7A,Lecture,Thursday,3,A-408,LECTURE
+Object Oriented Programming,Ms. Uzma Kiran,"BSSE-2,BSCGV-3",Lecture,Tuesday,11,A-320,LECTURE
+Discrete Structures,Ms. Tuba Mansoor,BSSE-2,Lecture,Thursday,12,B-302,LECTURE
+Operating Systems,Ms. Nadia Qureshi,BSSE-5,Lecture,Friday,8,B-307 (DLD),LECTURE
+Site Reliability Engineering,Ms. Uzma Kiran,BSSE-6,Lecture,Friday,6,A-408,LECTURE
+Pre-Calculus-1,PC Faculty 1,BSSE-1,Lecture,Wednesday,8,B-302,LECTURE
+Software Requirement Engineering,Ms. Nadia Qureshi,BSSE-4,Lecture,Thursday,16,A-322,LECTURE
+Graph Theory,Ms. Sidra Rani,BSCS-5B,Lecture,Wednesday,4,B-307 (DLD),LECTURE
+Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3A,Lecture,Monday,3,B-307 (DLD),LECTURE
+Programming Fundamentals,Ms. Ayesha Majid,BSCS-1E,Lecture,Wednesday,4,B-104,LECTURE
+Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3B,Lecture,Thursday,12,B-307 (DLD),LECTURE
+Computer Architecture,Mr. Khawar Iqbal,BSCS-3B,Lecture,Tuesday,12,A-321,LECTURE
+Problem Solving I,Dr. Aumme Hani,BSIT-1,Lecture,Thursday,11,A-317,LECTURE
+Problem Solving I,Mr. Noor Ullah Khan,BSCS-1B,Lecture,Monday,9,B-104,LECTURE
+Problem Solving I,Mr. Waqas Ahmad,BSCS-1D,Lecture,Tuesday,13,A-317,LECTURE
+Problem Solving I,Mr. Muhammad Ahmad,BSCS-3A,Lecture,Friday,13,B-305,LECTURE
+Application of ICT Lab,Mr. Talha Tariq,BSSE-1A,Lab,Tuesday,6,Lab 5,LAB
+Problem Solving I,Ms. Sidra Rani,BSCS-2B,Lecture,Monday,4,A-317,LECTURE
+Problem Solving I,Ms. Ayesha Majid,BSCS-1E,Lecture,Monday,6,B-105,LECTURE
+Problem Solving I,Ms. Tuba Mansoor,BSSE-1B,Lecture,Friday,10,B-304,LECTURE
+Computer Networks Lab,Ms. Kanza Zafar,"BSSE-5,6",Lab,Thursday,8,Lab 4,LAB
+Computer Organization & Assembly Language Lab,Ms. Mehwish Sami,BSCS-4,Lab,Monday,4,Lab 1,LAB
+Problem Solving I,Mr. Muhammad Ayaz Farid,BSSE-3A,Lecture,Wednesday,5,B-303,LECTURE
+Computer Networks Lab,Mr. Muhammad Sameer Sohail,BSCS-5B,Lab,Thursday,7,Lab 4,LAB
+Operating Systems Lab,Ms. Dua Mahmood,BSCS-5A,Lab,Friday,7,Lab 2,LAB
+Software Development, ,BSCS-7A,Lecture,Monday,2,B-306,LECTURE
+Software Development, ,BSCS-7A,Lecture,Wednesday,11,B-104,LECTURE
+Software Development, ,BSCS-7A,Lecture,Thursday,16,B-305,LECTURE
+Digital Logic & Design Lab,Ms. Saadia Aziz,BSCS-2A,Lab,Monday,16,Lab 6,LAB
+Applied Physics Lab,Ms. Hira Ateeq,BSCS-1A,Lab,Friday,5,Lab 1,LAB
+Applied Physics Lab,Ms. Rimsha Anwar,BSCS-1C,Lab,Monday,11,Lab 6,LAB
+Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1B,Lecture,Monday,6,B-305,LECTURE
+Discrete Structures,CS Faculty 2,BSCS-1B,Lecture,Thursday,4,A-321,LECTURE
+Application of ICT,CS Faculty 1,BSCS-1C,Lecture,Thursday,5,B-302,LECTURE
+Communication Skills,Ms. Fatima Zahid,BSCS-3B,Lecture,Tuesday,4,B-303,LECTURE
+Multivariate Calculus,Math Faculty 2,BSCS-3B,Lecture,Tuesday,12,B-304,LECTURE
+Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1B,Lecture,Thursday,9,B-301,LECTURE
+Discrete Structures,Ms. Tuba Mansoor,BSSE-1B,Lecture,Wednesday,4,B-304,LECTURE
+Application of ICT,Ms. Hijab Sahar,"BSDS-1,BSCGV-1",Lecture,Friday,14,A-320,LECTURE
+French Language,Ms. Muqadas Shahzadi,BSCS-7,Lecture,Friday,2,B-105,LECTURE
+Application of ICT,Mr. Talha Tariq,BSSE-1A,Lecture,Monday,10,B-104,LECTURE
+Application of ICT,CY Faculty,BSCY-1,Lecture,Friday,4,A-317,LECTURE
+Professional Practices,Ms. Sidra Rani,BSCS-8,Lecture,Tuesday,13,A-321,LECTURE
+Distributed Computing,Dr. Asif Nauman,BSCS-7C,Lecture,Thursday,9,A-320,LECTURE
+Application of ICT,CS Faculty 1,BSCS-1A,Lecture,Tuesday,14,B-304,LECTURE
+Discrete Structures,CY Faculty,BSCS-1D,Lecture,Tuesday,8,A-408,LECTURE
+Programming Fundamentals,Mr. Muhammad Haroon,BSCS-1D,Lecture,Wednesday,1,B-301,LECTURE
+Discrete Structures,IT Faculty,BSCS-2B,Lecture,Thursday,10,B-303,LECTURE
+Information Security,Mr. Waqas Ahmad,BSCS-7B,Lecture,Tuesday,3,B-306,LECTURE
+Functional English,Ms. Hira Rafique,BSIT-1,Lecture,Wednesday,15,B-301,LECTURE
+Programming Fundamentals,Dr. Aumme Hani,BSIT-1,Lecture,Friday,2,B-307 (DLD),LECTURE
+Artificial Intelligence,Dr. Ayesha Kashif,BSCS-6,Lecture,Tuesday,5,B-303,LECTURE
+Discrete Structures,IT Faculty,BSIT-1,Lecture,Tuesday,9,B-301,LECTURE
+"Health, Nutrition and Safety",HND Faculty,BSCS-7,Lecture,Friday,3,A-320,LECTURE
+Pre-Calculus-2,Math Faculty 3,BSCS-2,Lecture,Monday,5,A-322,LECTURE
+Computer Architecture,Mr. Khawar Iqbal,BSCS-3A,Lecture,Friday,5,B-305,LECTURE
+Linear Algebra,Math Faculty 1,BSCS-3A,Lecture,Monday,14,B-303,LECTURE
+Communication Skills,Ms. Fatima Zahid,BSCS-3A,Lecture,Thursday,1,A-322,LECTURE
+Information Security,Mr. Waqas Ahmad,BSCS-7A,Lecture,Thursday,11,A-320,LECTURE
+Digital Marketing,Business Faculty,BSCS-7,Lecture,Monday,2,A-317,LECTURE
+Programming Fundamentals,Ms. Ayesha Majid,BSCS-1E,Lecture,Tuesday,13,B-303,LECTURE
+Functional English,English Faculty,BSCS-1E,Lecture,Wednesday,11,B-301,LECTURE
+Database Systems,Dr. Muhammad Yasin,BSSE-4,Lecture,Tuesday,10,A-321,LECTURE
+Site Reliability Engineering,Ms. Uzma Kiran,BSSE-6,Lecture,Thursday,2,A-320,LECTURE
+Software Design & Architecture,Dr. Muhammad Yasin,"BSSE-5,6",Lecture,Monday,12,B-105,LECTURE
+Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3A,Lecture,Monday,2,B-301,LECTURE
+Computer Architecture,Ms. Kanza Zafar,BSSE-3A,Lecture,Friday,6,B-303,LECTURE
+Linear Algebra,Math Faculty 1,BSSE-3A,Lecture,Friday,5,B-307 (DLD),LECTURE
+Linear Algebra,Math Faculty 3,BSSE-3B,Lecture,Tuesday,16,B-306,LECTURE
+Pre-Calculus-1,Math Faculty 3,BSCS-1,Lecture,Friday,1,B-105,LECTURE
+Database Systems,Mr. Asim Mansha,BSCS-4,Lecture,Wednesday,13,A-320,LECTURE
+Computer Organization & Assembly Language,Dr. Jamal Uddin,BSCS-4,Lecture,Tuesday,13,A-321,LECTURE
+Design Principles & Practices I,CGV Faculty,"BSCGV-2,3",Lecture,Friday,15,B-307 (DLD),LECTURE
+Pre-Calculus-1,PC Faculty 4,BSDS-1,Lecture,Friday,15,A-408,LECTURE
+Discrete Structures,Ms. Tuba Mansoor,BSSE-2,Lecture,Tuesday,16,B-104,LECTURE
+Advanced Computer Programming,CS Faculty 3,BSCS-5A,Lecture,Thursday,6,B-305,LECTURE
+Operating Systems,Ms. Dua Mahmood,BSCS-5B,Lecture,Tuesday,16,B-301,LECTURE
+Computer Networks,Mr. Ahsan Imtiaz,BSCS-5B,Lecture,Friday,9,B-306,LECTURE
+Formal Methods,Ms. Nadia Qureshi,"BSSE-5,6",Lecture,Tuesday,3,A-320,LECTURE
+Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5B,Lecture,Thursday,4,B-303,LECTURE
+Digital Logic & Design,Ms. Saadia Aziz,BSCS-2A,Lab,Wednesday,8,Lab 6,LAB
+Technical & Business Writing,Ms. Mahwish Aslam,BSCS-4,Lecture,Tuesday,10,B-307 (DLD),LECTURE
+Problem Solving I,Ms. Atika Islam,BSCS-1C,Lecture,Thursday,6,B-104,LECTURE
+Problem Solving I,Ms. Zarmina Jahangir,BSCS-1A,Lecture,Monday,13,B-305,LECTURE
+Mobile Application Development Lab,Mr. Muhammad Haroon,BSCS-6,Lab,Monday,1,Lab 3,LAB
+Problem Solving I,Ms. Fatima Shahzad,BSCY-1,Lecture,Monday,10,A-317,LECTURE
+Problem Solving I,Mr. Abdul Raheem Aleem,BSSE-1A,Lecture,Friday,11,B-306,LECTURE
+Web Programming Lab,Mr. Muhammad Mohsin,BSSE-4,Lab,Monday,5,Lab 4,LAB
+Problem Solving I,Dr. Awais Sattar,"BSDS-1,BSCGV-1,2,3",Lecture,Wednesday,10,B-307 (DLD),LECTURE
+Application of ICT Lab,Mr. Talha Tariq,BSSE-1B,Lecture,Friday,1,B-104,LECTURE
+Problem Solving I,Mr. Muhammad Ayaz Farid,BSSE-3B,Lecture,Thursday,4,B-104,LECTURE
+Problem Solving I,Ms. Fatima Shahzad,BSCS-2A,Lecture,Friday,16,B-306,LECTURE
+Problem Solving I,Mr. Muhammad Fawad,BSSE-2,Lecture,Thursday,10,B-307 (DLD),LECTURE
+Problem Solving I,Ms. Mahjabeen Sami,BSCS-3C,Lecture,Wednesday,10,B-301,LECTURE
+Computer Networks Lab,Mr. Muhammad Sameer Sohail,BSCS-5A,Lab,Thursday,11,Lab 1,LAB
+Application of ICT Lab,CS Faculty 6,BSCS-1E,Lab,Monday,1,Lab 5,LAB
+RCST Computer Lab,,,Lab,Monday,9,Lab 2,LAB
+Software Development,,BSCS-7B,Lecture,Thursday,5,B-305,LECTURE
+Software Development,,BSCS-7B,Lecture,Monday,3,B-305,LECTURE
+Software Development,,BSCS-7B,Lecture,Wednesday,6,A-321,LECTURE
+Digital Logic & Design Lab,Ms. Saadia Aziz,BSCS-2B,Lab,Thursday,3,Lab 3,LAB
+Applied Physics Lab,Ms. Hira Ateeq,BSCS-1A,Lab,Thursday,10,Lab 5,LAB
+Applied Physics Lab,Ms. Rimsha Anwar,BSCS-1C,Lab,Wednesday,14,Lab 1,LAB
+Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1B,Lecture,Monday,15,B-302,LECTURE
+Functional English,Mr. Muhammad Faraz,BSCS-1A,Lecture,Monday,15,B-306,LECTURE
+Programming Fundamentals,Ms. Atika Islam,BSCS-1C,Lecture,Friday,5,B-105,LECTURE
+Functional English,Ms. Mahwish Aslam,BSCS-1C,Lecture,Monday,4,B-306,LECTURE
+Distributed Computing,Dr. Asif Nauman,BSCS-7B,Lecture,Friday,10,A-321,LECTURE
+Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7B,Lecture,Wednesday,1,B-303,LECTURE
+Applied Physics,Ms. Hira Ateeq,BSCS-1B,Lecture,Monday,1,B-301,LECTURE
+Advanced Computer Programming,Ms. Uzma Kiran,BSSE-4,Lecture,Wednesday,15,A-408,LECTURE
+Applied Physics,Ms. Rimsha Anwar,BSCS-1D,Lecture,Tuesday,4,B-304,LECTURE
+Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7C,Lecture,Tuesday,11,A-322,LECTURE
+Information Security,Mr. Waqas Ahmad,BSCS-7C,Lecture,Monday,16,A-320,LECTURE
+Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1A,Lecture,Thursday,12,B-301,LECTURE
+Functional English,Ms. Fatima Zahid,BSSE-1A,Lecture,Tuesday,12,B-305,LECTURE
+Discrete Structures,Ms. Ayesha Majid,BSCS-1E,Lecture,Wednesday,12,B-302,LECTURE
+Application of ICT,CS Faculty 6,BSCS-1E,Lecture,Wednesday,1,B-304,LECTURE
+Applied Physics,Mr. Tasawar Abbas,BSSE-1B,Lecture,Monday,14,A-317,LECTURE
+Programming Fundamentals,Dr. Ayesha Kashif,BSCY-1,Lecture,Friday,15,B-302,LECTURE
+Functional English,Ms. Mahwish Aslam,BSCY-1,Lecture,Thursday,10,A-321,LECTURE
+Compiler Construction,Dr. Jamal Uddin,BSCS-8,Lecture,Thursday,4,B-301,LECTURE
+Applied Physics,Ms. Maiza Akhter,"BSDS-1,BSCGV-1,2,3",Lecture,Wednesday,16,A-320,LECTURE
+Advanced Computer Programming,CS Faculty 3,BSCS-5B,Lecture,Thursday,12,A-408,LECTURE
+Applied Physics,Dr. Atiq Ur Rehman,BSIT-1,Lecture,Monday,4,A-321,LECTURE
+Technopreneurship,Mr. Ahsan Imtiaz,BSCS-6,Lecture,Monday,14,A-408,LECTURE
+Communication Skills,Ms. Fatima Zahid,BSCS-3A,Lecture,Friday,16,B-302,LECTURE
+Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3A,Lecture,Wednesday,15,B-304,LECTURE
+Multivariate Calculus,Math Faculty 2,BSCS-3A,Lecture,Friday,9,A-408,LECTURE
+Software Engineering,Ms. Atika Islam,BSCS-4,Lecture,Tuesday,14,A-322,LECTURE
+Technical & Business Writing,Ms. Mahwish Aslam,"BSSE-4,BSCGV-3",Lecture,Friday,3,B-304,LECTURE
+Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3A,Lecture,Thursday,15,B-302,LECTURE
+Software Engineering,Mr. Muhammad Fawad,BSSE-3A,Lecture,Tuesday,7,B-307 (DLD),LECTURE
+Computer Architecture,Ms. Kanza Zafar,BSSE-3B,Lecture,Tuesday,8,A-321,LECTURE
+Operating Systems,Ms. Dua Mahmood,BSCS-5A,Lecture,Wednesday,16,B-105,LECTURE
+Theory of Automata,Dr. Jamal Uddin,BSCS-6,Lecture,Friday,1,B-104,LECTURE
+Artificial Intelligence,Dr. Ayesha Kashif,BSCS-6,Lecture,Tuesday,3,B-307 (DLD),LECTURE
+Probability & Statistics,Stats Faculty,BSSE-2,Lecture,Friday,14,B-105,LECTURE
+Communication Skills,Ms. Fatima Zahid,BSCS-3B,Lecture,Wednesday,8,A-322,LECTURE
+Linear Algebra,Math Faculty 1,BSCS-3C,Lecture,Tuesday,8,B-306,LECTURE
+Discrete Structures,Ms. Hijab Sahar,BSCS-2A,Lecture,Friday,15,B-307 (DLD),LECTURE
+Object Oriented Programming,Ms. Javaria Abid,BSCS-2A,Lecture,Wednesday,10,A-320,LECTURE
+Computer Networks,Ms. Kanza Zafar,"BSSE-5,6",Lecture,Thursday,15,B-305,LECTURE
+Pre-Calculus-1,PC Faculty 2,BSIT-1,Lecture,Monday,7,B-301,LECTURE
+Software Requirement Engineering,Ms. Nadia Qureshi,BSSE-4,Lecture,Tuesday,11,B-303,LECTURE
+Computer Architecture,Mr. Khawar Iqbal,BSCS-3C,Lecture,Friday,1,B-303,LECTURE
+Operating Systems,Ms. Nadia Qureshi,BSSE-5,Lecture,Tuesday,3,A-408,LECTURE
+Digital Logic & Design,Ms. Saadia Aziz,BSCS-2B,Lab,Tuesday,7,Lab 6,LAB
+Data Structures & Algorithms,Mr. Abdul Raheem Aleem,BSSE-3B,Lecture,Thursday,9,B-104,LECTURE
+Software Engineering,Mr. Muhammad Fawad,BSSE-3B,Lecture,Wednesday,5,A-320,LECTURE
+Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5A,Lecture,Friday,9,A-321,LECTURE
+Computer Networks,Dr. Muhammad Jasim Saeed,BSCS-5A,Lecture,Thursday,15,B-306,LECTURE
+Distributed Computing,Dr. Sheheryar Malik,BSCS-7A,Lecture,Wednesday,2,A-322,LECTURE
+Data Structures & Algorithms,Mr. Mudassar Rehman,BSCS-3B,Lecture,Friday,3,B-105,LECTURE
+Computer Architecture,Mr. Khawar Iqbal,BSCS-3B,Lecture,Friday,10,A-322,LECTURE
+Programming Fundamentals Lab,Dr. Aumme Hani,BSIT-1,Lab,Monday,10,Lab 3,LAB
+Programming Fundamentals Lab,Ms. Madeeha Kanwal,BSSE-1B,Lab,Wednesday,12,Lab 5,LAB
+Programming Fundamentals Lab,Mr. Muhammad Sameer Sohail,BSCS-1D,Lab,Thursday,16,Lab 5,LAB
+Object Oriented Programming Lab,Ms. Javaria Abid,BSCS-2B,Lab,Tuesday,1,Lab 6,LAB
+Programming Fundamentals Lab,Ms. Zarmina Jahangir,BSCS-1B,Lab,Friday,1,Lab 3,LAB
+Software Design & Architecture Lab,Dr. Muhammad Yasin,"BSSE-5,6",Lab,Monday,4,Lab 4,LAB
+Application of ICT Lab,CY Faculty,BSCY-1,Lab,Tuesday,8,Lab 3,LAB
+Application of ICT Lab,Ms. Mahjabeen Sami,BSCS-1A,Lab,Monday,12,Lab 4,LAB
+Operating Systems Lab,Ms. Dua Mahmood,BSCS-5B,Lab,Wednesday,13,Lab 2,LAB
+Application of ICT Lab,Ms. Mehwish Sami,BSCS-1C,Lab,Wednesday,1,Lab 1,LAB
+Application of ICT Lab,Ms. Hijab Sahar,"BSDS-1,BSCGV-1",Lab,Monday,15,Lab 3,LAB
+Data Structures & Algorithms Lab,Mr. Asim Mansha,BSCS-3C,Lab,Thursday,6,Lab 2,LAB
+Web Programming Lab,Mr. Muhammad Haroon,BSCS-4,Lab,Friday,7,Lab 1,LAB
+Design Principles & Practices I Lab,CGV Faculty,"BSCGV-2,3",Lab,Thursday,14,Lab 4,LAB
+RCST Computer Lab,,,Lab,Tuesday,11,Lab 1,LAB
+Software Development,,BSCS-7C,Lecture,Monday,2,B-105,LECTURE
+Software Development,,BSCS-7C,Lecture,Wednesday,9,B-305,LECTURE
+Software Development,,BSCS-7C,Lecture,Wednesday,10,B-105,LECTURE
+Applied Physics Lab,Physics Faculty,BSCS-1E,Lab,Tuesday,16,Lab 1,LAB
+Applied Physics Lab,Mr. Tasawar Abbas,BSSE-1A,Lab,Friday,9,Lab 6,LAB
+Applied Physics,Ms. Hira Ateeq,BSCS-1A,Lecture,Friday,3,B-104,LECTURE
+Communication Skills,Ms. Fatima Zahid,BSCS-3C,Lecture,Wednesday,11,B-104,LECTURE
+Applied Physics,Ms. Rimsha Anwar,BSCS-1C,Lecture,Wednesday,10,A-322,LECTURE
+Object Oriented Programming,Ms. Javaria Abid,BSCS-2B,Lecture,Thursday,10,A-322,LECTURE
+Probability & Statistics,Stats Faculty,BSCS-2B,Lecture,Wednesday,5,B-306,LECTURE
+Programming Fundamentals,Ms. Zarmina Jahangir,BSCS-1B,Lecture,Wednesday,7,B-303,LECTURE
+Functional English,Mr. Muhammad Faraz,BSCS-1B,Lecture,Friday,14,A-320,LECTURE
+Programming Fundamentals,Mr. Muhammad Haroon,BSCS-1D,Lecture,Friday,5,A-320,LECTURE
+Functional English,Mr. Muhammad Faraz,BSCS-1D,Lecture,Friday,3,A-317,LECTURE
+Data Structures & Algorithms,Mr. Asim Mansha,BSCS-3C,Lecture,Wednesday,14,A-321,LECTURE
+Multivariate Calculus,Math Faculty 2,BSCS-3C,Lecture,Tuesday,13,B-105,LECTURE
+Discrete Structures,Ms. Tuba Mansoor,BSSE-1A,Lecture,Friday,12,B-302,LECTURE
+Communication Skills,Ms. Fatima Zahid,BSSE-2,Lecture,Thursday,14,B-306,LECTURE
+Applied Physics,Ms. Maiza Akhter,BSCY-1,Lecture,Tuesday,16,B-305,LECTURE
+Linear Algebra,Math Faculty 3,BSSE-3B,Lecture,Thursday,7,B-305,LECTURE
+Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3B,Lecture,Friday,12,B-307 (DLD),LECTURE
+Functional English,Ms. Fatima Zahid,"BSDS-1,BSCGV-1",Lecture,Tuesday,7,B-303,LECTURE
+Linear Algebra,Math Faculty 1,BSCS-3B,Lecture,Friday,1,A-321,LECTURE
+Discrete Structures,Ms. Tuba Mansoor,BSSE-1B,Lecture,Wednesday,16,B-104,LECTURE
+Functional English,Ms. Mahwish Aslam,BSSE-1B,Lecture,Wednesday,9,A-317,LECTURE
+French Language,Ms. Muqadas Shahzadi,BSCS-7,Lecture,Thursday,4,A-322,LECTURE
+Distributed Computing,Dr. Asif Nauman,BSCS-7C,Lecture,Thursday,14,B-305,LECTURE
+Technical & Business Writing,Ms. Mahwish Aslam,"BSSE-4,BSCGV-3",Lecture,Friday,13,B-303,LECTURE
+Database Systems,Dr. Muhammad Yasin,BSSE-4,Lecture,Thursday,10,A-320,LECTURE
+Professional Practices,Ms. Sidra Rani,BSCS-8,Lecture,Tuesday,7,B-105,LECTURE
+"Health, Nutrition and Safety",HND Faculty,BSCS-7,Lecture,Monday,3,B-105,LECTURE
+Computer Architecture,Mr. Khawar Iqbal,BSCS-3A,Lecture,Tuesday,8,B-307 (DLD),LECTURE
+Linear Algebra,Math Faculty 1,BSCS-3A,Lecture,Wednesday,9,A-321,LECTURE
+Probability & Statistics,Stats Faculty,BSCS-2B,Lecture,Thursday,1,B-104,LECTURE
+Digital Marketing,Business Faculty,BSCS-7,Lecture,Friday,2,B-104,LECTURE
+Pre-Calculus-2,Math Faculty 3,BSCS-2,Lecture,Monday,3,B-301,LECTURE
+Graph Theory,Ms. Sidra Rani,BSCS-5A,Lecture,Thursday,8,B-306,LECTURE
+Operating Systems,Ms. Dua Mahmood,BSCS-5A,Lecture,Monday,7,A-408,LECTURE
+Graph Theory,Ms. Sidra Rani,BSCS-5B,Lecture,Tuesday,5,A-321,LECTURE
+Probability & Statistics,Stats Faculty,BSSE-2,Lecture,Wednesday,2,B-302,LECTURE
+Programming Fundamentals,Dr. Awais Sattar,"BSDS-1,BSCGV-2",Lecture,Tuesday,6,B-302,LECTURE
+Database Systems,Mr. Asim Mansha,BSCS-4,Lecture,Thursday,9,B-306,LECTURE
+Calculus and Analytic Geometry,Math Faculty 2,BSCGV-2,Lecture,Thursday,5,B-304,LECTURE
+Software Engineering,Ms. Atika Islam,BSCS-4,Lecture,Wednesday,11,B-306,LECTURE
+Technical & Business Writing,Ms. Mahwish Aslam,BSCS-4,Lecture,Monday,10,B-105,LECTURE
+Pre-Calculus-1,Math Faculty 3,BSCS-1,Lecture,Wednesday,3,A-321,LECTURE
+Programming Fundamentals,Dr. Aumme Hani,BSIT-1,Lecture,Wednesday,12,B-304,LECTURE
+Functional English,Ms. Hira Rafique,BSIT-1,Lecture,Friday,4,B-307 (DLD),LECTURE
+Computer Architecture,Ms. Kanza Zafar,BSSE-3A,Lecture,Thursday,1,A-408,LECTURE
+Pre-Calculus-1,PC Faculty 3,BSCY-1,Lecture,Monday,9,B-307 (DLD),LECTURE
+Object Oriented Programming,Ms. Uzma Kiran,"BSSE-2,BSCGV-3",Lecture,Tuesday,15,B-303,LECTURE
+Formal Methods,Ms. Nadia Qureshi,"BSSE-5,6",Lecture,Wednesday,7,A-322,LECTURE
+Multivariate Calculus,Math Faculty 2,BSCS-3B,Lecture,Friday,2,A-322,LECTURE
+Computer Networks,Ms. Kanza Zafar,"BSSE-5,6",Lecture,Friday,14,B-305,LECTURE
+Web Engineering,Mr. Talha Tariq,"BSSE-5,6",Lecture,Wednesday,11,B-302,LECTURE
+Information Security,Mr. Waqas Ahmad,BSCS-7B,Lecture,Wednesday,14,B-301,LECTURE
+Digital Logic & Design,Ms. Saadia Aziz,BSCS-2A,Lab,Tuesday,5,Lab 4,LAB
+Probability & Statistics,Stats Faculty,BSCS-2A,Lecture,Wednesday,12,A-321,LECTURE
+Blockchain Technologies,Mr. Mudassar Rehman,BSCS-6,Lecture,Monday,10,B-307 (DLD),LECTURE
+Functional English,English Faculty,BSCS-1E,Lecture,Wednesday,6,B-302,LECTURE
+Programming Fundamentals Lab,Ms. Atika Islam,BSCS-1C,Lab,Tuesday,11,Lab 4,LAB
+Programming Fundamentals Lab,Ms. Zarmina Jahangir,BSCS-1A,Lab,Wednesday,13,Lab 3,LAB
+Application of ICT Lab,Ms. Mehwish Sami,BSCS-1D,Lab,Monday,8,Lab 3,LAB
+Programming Fundamentals Lab,Ms. Fatima Shahzad,BSCY-1,Lab,Tuesday,9,Lab 3,LAB
+Programming Fundamentals Lab,Ms. Madeeha Kanwal,BSSE-1A,Lab,Thursday,2,Lab 6,LAB
+Artificial Intelligence Lab,Ms. Mahjabeen Sami,BSCS-6,Lab,Tuesday,13,Lab 3,LAB
+Data Structures & Algorithms Lab,Mr. Abdul Raheem Aleem,BSSE-3A,Lab,Wednesday,4,Lab 6,LAB
+Application of ICT Lab,Ms. Mahjabeen Sami,BSCS-1B,Lab,Tuesday,1,Lab 6,LAB
+Advanced Computer Programming Lab,Ms. Uzma Kiran,BSSE-4,Lab,Wednesday,4,Lab 2,LAB
+Programming Fundamentals Lab,Ms. Ayesha Majid,BSCS-1E,Lab,Thursday,3,Lab 6,LAB
+Application of ICT Lab,IT Faculty,BSIT-1,Lab,Monday,11,Lab 3,LAB
+Advanced Computer Programming Lab,Mr. Muhammad Ahmad,BSCS-5B,Lab,Friday,14,Lab 4,LAB
+RCST Computer Lab,,,Lab,Tuesday,4,Lab 1,LAB
+Distributed Computing,Dr. Sheheryar Malik,BSCS-7A,Lecture,Tuesday,7,B-307 (DLD),LECTURE
+Data Structures & Algorithms Lab,Mr. Mudassar Rehman,BSCS-3B,Lab,Tuesday,10,Lab 1,LAB
+Software Development,,BSCS-8,Lecture,Thursday,7,B-304,LECTURE
+Software Development,,BSCS-8,Lecture,Wednesday,14,B-304,LECTURE
+Software Development,,BSCS-8,Lecture,Thursday,2,B-303,LECTURE
+Applied Physics Lab,Mr. Tasawar Abbas,BSSE-1B,Lab,Thursday,14,Lab 1,LAB
+Applied Physics Lab,Ms. Maiza Akhter,"BSDS-1,BSCGV-1,2,3",Lab,Monday,6,Lab 1,LAB
+Discrete Structures,CS Faculty 2,BSCS-1A,Lecture,Monday,1,A-317,LECTURE
+Functional English,Mr. Muhammad Faraz,BSCS-1A,Lecture,Tuesday,2,A-322,LECTURE
+Functional English,Ms. Mahwish Aslam,BSCS-1C,Lecture,Friday,11,B-302,LECTURE
+Discrete Structures,CS Faculty 2,BSCS-1C,Lecture,Thursday,16,A-321,LECTURE
+Functional English,Mr. Muhammad Faraz,BSCS-1B,Lecture,Thursday,8,B-105,LECTURE
+Discrete Structures,CS Faculty 2,BSCS-1B,Lecture,Tuesday,4,A-317,LECTURE
+Web Engineering,Mr. Talha Tariq,"BSSE-5,6",Lecture,Tuesday,2,B-306,LECTURE
+Discrete Structures,CY Faculty,BSCS-1D,Lecture,Tuesday,3,B-104,LECTURE
+Functional English,Mr. Muhammad Faraz,BSCS-1D,Lecture,Thursday,15,B-307 (DLD),LECTURE
+Discrete Structures,Ms. Hijab Sahar,"BSDS-1,BSCGV-3",Lecture,Wednesday,7,A-320,LECTURE
+Applied Physics,Mr. Tasawar Abbas,BSSE-1A,Lab,Wednesday,9,Lab 1,LAB
+Pre-Calculus-1,PC Faculty 5,BSCGV-1,Lecture,Monday,13,A-322,LECTURE
+Discrete Structures,IT Faculty,BSIT-1,Lecture,Monday,9,B-105,LECTURE
+Information Security,Mr. Waqas Ahmad,BSCS-7A,Lecture,Thursday,13,B-301,LECTURE
+Multivariate Calculus,Math Faculty 2,BSCS-3A,Lecture,Friday,3,B-104,LECTURE
+Distributed Computing,Dr. Asif Nauman,BSCS-7B,Lecture,Monday,7,B-104,LECTURE
+Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7B,Lecture,Tuesday,6,B-304,LECTURE
+Functional English,Ms. Mahwish Aslam,BSSE-1B,Lecture,Tuesday,7,A-321,LECTURE
+Programming Fundamentals,Ms. Madeeha Kanwal,BSSE-1B,Lecture,Friday,4,A-322,LECTURE
+Discrete Structures,CY Faculty,BSCY-1,Lecture,Thursday,4,B-304,LECTURE
+Complex Problem Solving,Mr. Noor Ullah Khan,BSCS-7C,Lecture,Monday,4,A-408,LECTURE
+Information Security,Mr. Waqas Ahmad,BSCS-7C,Lecture,Thursday,7,A-408,LECTURE
+Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3A,Lecture,Wednesday,11,B-105,LECTURE
+Linear Algebra,Math Faculty 1,BSSE-3A,Lecture,Wednesday,11,B-302,LECTURE
+Multivariate Calculus,Math Faculty 2,BSCS-3C,Lecture,Wednesday,2,A-321,LECTURE
+Linear Algebra,Math Faculty 1,BSCS-3C,Lecture,Tuesday,4,B-307 (DLD),LECTURE
+Pre-Calculus-2,Math Faculty 3,BSSE-2,Lecture,Wednesday,8,B-105,LECTURE
+College Algebra,Math Faculty 3,BSCGV-1,Lecture,Wednesday,15,A-322,LECTURE
+Drawing I Lab,CGV Faculty,"BSCGV-1,2",Lab,Thursday,4,Lab 5,LAB
+Discrete Structures,Ms. Ayesha Majid,BSCS-1E,Lecture,Wednesday,9,A-320,LECTURE
+Applied Physics,Physics Faculty,BSCS-1E,Lab,Monday,11,Lab 6,LAB
+Functional English,Ms. Fatima Zahid,BSSE-1A,Lecture,Thursday,11,B-303,LECTURE
+Computer Architecture,Mr. Khawar Iqbal,BSCS-3C,Lecture,Monday,2,A-408,LECTURE
+Computer Architecture,Ms. Kanza Zafar,BSSE-3B,Lecture,Monday,1,B-304,LECTURE
+Business Process Engineering,Mr. Muhammad Mohsin,BSSE-3B,Lecture,Wednesday,7,B-305,LECTURE
+Discrete Structures,IT Faculty,BSCS-2B,Lecture,Wednesday,16,B-105,LECTURE
+Digital Logic & Design,Ms. Saadia Aziz,BSCS-2B,Lab,Thursday,1,Lab 1,LAB
+Probability & Statistics,Stats Faculty,BSCS-2A,Lecture,Thursday,2,B-303,LECTURE
+Technopreneurship,Mr. Ahsan Imtiaz,BSCS-6,Lecture,Tuesday,10,B-306,LECTURE
+Blockchain Technologies,Mr. Mudassar Rehman,BSCS-6,Lecture,Wednesday,3,B-306,LECTURE
+Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5B,Lecture,Friday,8,A-317,LECTURE
+Computer Networks,Mr. Ahsan Imtiaz,BSCS-5B,Lecture,Wednesday,2,B-105,LECTURE
+Programming Fundamentals Lab,Dr. Awais Sattar,"BSDS-1,BSCGV-2",Lab,Tuesday,9,Lab 5,LAB
+Operating Systems Lab,Ms. Nadia Qureshi,BSSE-5,Lab,Monday,14,Lab 2,LAB
+Object Oriented Programming Lab,Ms. Javaria Abid,BSCS-2A,Lab,Thursday,8,Lab 3,LAB
+Database Systems Lab,Mr. Muhammad Ayaz Farid,BSSE-4,Lab,Monday,16,Lab 1,LAB
+Communication Skills,Ms. Fatima Zahid,BSSE-2,Lecture,Friday,16,A-320,LECTURE
+Object Oriented Programming Lab,Mr. Muhammad Ayaz Farid,"BSSE-2,BSCGV-3",Lab,Friday,14,Lab 2,LAB
+Data Structures & Algorithms Lab,Mr. Abdul Raheem Aleem,BSSE-3B,Lab,Tuesday,6,Lab 2,LAB
+Data Structures & Algorithms Lab,Mr. Mudassar Rehman,BSCS-3A,Lab,Tuesday,15,Lab 4,LAB
+Linear Algebra,Math Faculty 1,BSCS-3B,Lecture,Friday,16,B-104,LECTURE
+Problem Solving I,Mr. Muhammad Sameer Sohail,BSCS-3B,Lecture,Thursday,5,B-307 (DLD),LECTURE
+Database Systems Lab,Mr. Asim Mansha,BSCS-4,Lab,Friday,12,Lab 5,LAB
+Computer Organization & Assembly Language,Dr. Jamal Uddin,BSCS-4,Lecture,Tuesday,5,B-301,LECTURE
+Advanced Computer Programming Lab,Mr. Muhammad Ahmad,BSCS-5A,Lab,Friday,1,Lab 5,LAB
+Design & Analysis of Algorithms,Dr. Madeeha Fatima,BSCS-5A,Lecture,Tuesday,3,B-105,LECTURE
+Applied Physics Lab,Ms. Maiza Akhter,BSCY-1,Lab,Thursday,9,Lab 2,LAB
+Applied Physics Lab,Dr. Atiq Ur Rehman,BSIT-1,Lab,Friday,10,Lab 2,LAB
+Islamic Studies,Ms. Tahira Ramzan,BSCS-2A,Lecture,Thursday,10,B-304,LECTURE
+Islamic Studies,Tahira Ramzan,BSCS-2B,Lecture,Friday,9,B-301,LECTURE
+Islamic Studies,Ms. Ammara Abbas,BSSE-2,Lecture,Monday,6,B-105,LECTURE
+Family Life in 21st Century,Ammara Abbas,BSCS-8,Lecture,Thursday,5,B-302,LECTURE
+Intro to Hadith & Seerah,Bushra Ghafoor,BSCS-4,Lecture,Friday,10,A-317,LECTURE
+Intro to Hadith & Seerah,Bushra Ghafoor,BSSE-4,Lecture,Monday,7,B-302,LECTURE

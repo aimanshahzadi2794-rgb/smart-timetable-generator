@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Smart Timetable Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="main-container">
+
+    <!-- LEFT PANEL: Instructions -->
+    <div class="left-panel">
+        <h2>📋 Algorithm Flow</h2>
+        <ol>
+            <li><strong>Prepare Data:</strong> Upload sessions and rooms CSV files.</li>
+            <li><strong>Load & Validate:</strong> Check for missing rooms or session inconsistencies.</li>
+            <li><strong>Generate Timeslots:</strong> Define days, times, and breaks.</li>
+            <li><strong>Initialize Population:</strong> Smart chromosome generation avoiding conflicts.</li>
+            <li><strong>Evaluate Fitness:</strong> Penalize conflicts (teacher, section, room, break, etc.).</li>
+            <li><strong>Run Genetic Algorithm:</strong>
+                <ul>
+                    <li>Selection (Tournament)</li>
+                    <li>Crossover (Ordered)</li>
+                    <li>Mutation (Smart / Adaptive)</li>
+                    <li>Repair (Room type mismatches)</li>
+                    <li>Elitism & Best Chromosome Tracking</li>
+                </ul>
+            </li>
+            <li><strong>Generate Timetable:</strong> HTML table with color-coded sessions.</li>
+            <li><strong>Analyze:</strong> Room usage, teacher workload, section distribution.</li>
+            <li><strong>Download:</strong> Save timetable as HTML or Excel.</li>
+        </ol>
+        
+        <div class="code-section">
+            <h3>🧠 Python Code Components</h3>
+            <div class="code-block">
+                <h4>Import Statements:</h4>
+                <code>
+import pandas as pd           # Data handling for sessions & rooms<br>
+import random                 # Random operations in GA<br>
+import copy                   # Deep copying chromosomes<br>
+import numpy as np            # Numerical computations<br>
+import matplotlib.pyplot as plt # Visualization<br>
+from collections import defaultdict, Counter # Efficient data structures<br>
+import math                   # Mathematical calculations
+                </code>
+            </div>
+            
+            <div class="code-block">
+                <h4>Core Classes:</h4>
+                <code>
+Session              # Represents a teaching session<br>
+Chromosome           # Timetable solution representation<br>
+FitnessCalculator    # Evaluates timetable quality<br>
+GeneticOperators     # Crossover, mutation, selection<br>
+GeneticAlgorithm     # Main GA engine<br>
+TimetableVisualizer  # HTML/visual output<br>
+ScheduleAnalyzer     # Statistical analysis
+                </code>
+            </div>
+            
+            <div class="code-block">
+                <h4>Key Functions:</h4>
+                <code>
+load_sessions_from_csv()<br>
+load_rooms_from_csv()<br>
+build_timeslots_enhanced()<br>
+run_scheduler()      # Main entry point
+                </code>
+            </div>
+        </div>
+        
+        <div class="tip-box">
+            <h4>💡 Pro Tips:</h4>
+            <ul>
+                <li>CSV files must have correct column names</li>
+                <li>Lab sessions require LAB-type rooms</li>
+                <li>Lecture sessions require LECTURE-type rooms</li>
+                <li>Higher fitness = better schedule (0-1 scale)</li>
+                <li>Zero penalty = perfect schedule</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- RIGHT PANEL: Interactive Timetable Generator -->
+    <div class="right-panel">
+
+        <div class="header">
+            <h1>🤖 AI Smart Timetable Generator</h1>
+            <p>Automatically generate optimized academic timetables using AI</p>
+        </div>
+
+        <div class="card upload-card">
+            <input type="file" id="sessionsFile" hidden>
+            <button class="upload-btn" onclick="document.getElementById('sessionsFile').click()">
+                <i class="fas fa-file-upload"></i> Upload Sessions CSV
+            </button>
+            <span id="sessionsName" class="file-name">No file selected</span>
+
+            <input type="file" id="roomsFile" hidden>
+            <button class="upload-btn" onclick="document.getElementById('roomsFile').click()">
+                <i class="fas fa-building"></i> Upload Rooms CSV
+            </button>
+            <span id="roomsName" class="file-name">No file selected</span>
+
+            <button class="generate-btn" onclick="generateTimetable()">
+                <i class="fas fa-robot"></i> Generate Timetable
+            </button>
+
+            <div class="download-buttons">
+                <button class="download-btn" onclick="download('html')">
+                    <i class="fas fa-file-code"></i> Download HTML
+                </button>
+                <button class="download-btn" onclick="download('xlsx')">
+                    <i class="fas fa-file-excel"></i> Download Excel
+                </button>
+            </div>
+
+            <p id="status"></p>
+        </div>
+
+        <div id="timetableContainer" class="timetable-container"></div>
+        <div id="resultDiv"></div>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
